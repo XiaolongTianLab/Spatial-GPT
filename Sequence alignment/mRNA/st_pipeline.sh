@@ -1,16 +1,3 @@
-#!/bin/bash
-#SBATCH --partition=<your_partition_name>
-#SBATCH --job-name=<your_sample_name>_stpipeline
-#SBATCH --mail-type=END,FAIL
-#SBATCH --mail-user=<your_email>
-#SBATCH --output=stpipeline.%j.out
-#SBATCH --error=stpipeline.%j.err
-#SBATCH --ntasks=1
-#SBATCH --cpus-per-task=16
-#SBATCH --mem-per-cpu=8G
-#SBATCH --time=10:00:00
-
-
 # Load required modules and activate conda environment
 module load miniconda
 conda activate <your_conda_environment>
