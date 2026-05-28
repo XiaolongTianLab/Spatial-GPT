@@ -1,16 +1,3 @@
-#!/bin/bash
-#SBATCH --partition=<partition_name>
-#SBATCH --job-name=citeseq_count
-#SBATCH --mail-type=END,FAIL
-#SBATCH --mail-user=<your_email>
-#SBATCH --output=logs/%x.%j.out
-#SBATCH --error=logs/%x.%j.err
-#SBATCH --ntasks=1
-#SBATCH --cpus-per-task=5
-#SBATCH --mem=10G
-#SBATCH --time=8:00:00
-
-
 module load miniconda
 conda activate <your_environment>
 
