@@ -1,2 +1,0 @@
-# prepare input files
-Rscript build_merged_RDS.R
