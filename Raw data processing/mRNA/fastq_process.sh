@@ -1,3 +1,6 @@
+module load miniconda
+conda activate <your_environment>
+
 # Set project directory
 PROJECT_DIR=/path/to/your/project
 
