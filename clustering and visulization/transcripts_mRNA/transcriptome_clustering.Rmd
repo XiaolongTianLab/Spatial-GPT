@@ -1,5 +1,6 @@
 ---
 title: "transciptome_clustering"
+author: "Xiaolong Tian"
 output: html_document
 ---
 ```{r setup, include=FALSE}
