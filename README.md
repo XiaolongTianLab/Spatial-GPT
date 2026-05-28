@@ -6,7 +6,7 @@ This repository provides code for raw data processing, downstream analysis, and 
 
 <p><img src="https://github.com/XiaolongTianLab/Spatial-GPT/blob/main/Schematic_workflow_of_DBiT-GPT.png" alt="foo bar" title="train &amp; tracks" /></p>
 
-##DBiT-GPT
+## DBiT-GPT
 
 1 Pixel identification
 
