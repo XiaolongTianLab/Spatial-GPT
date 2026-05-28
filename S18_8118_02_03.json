@@ -1,0 +1,16 @@
+{
+    "R1": "S18_1013_CKDL250028491-1A_22Y7T3LT4_L6_2.fq.gz",
+    "R2": "S18_1013_CKDL250028491-1A_22Y7T3LT4_L6_1.fq.gz",
+    "barcode_file": "spatial_barcodes.txt",
+    "PrimerStructure": "AAGCAGTGGTATCAACGCAGAGTGAATGGG_b_A{10}N{150}",
+    "StructureUMI": "GTGGCCGATGTTTCGCATCGGCGTACGACT_10",
+    "StructureBarcode": "12_ATCCACGTGCTTGAGAGGCCAGAGCATTCG:ATCCACGTGCTTGAGAGGCCAGAGCATTCG...GTGGCCGATGTTTCGCATCGGCGTACGACT",
+    "threadnum": 16,
+    "steps": 7,
+    "addlowqreads": "True",
+    "manually_set_barcode_details": "True",
+    "outputfolder": "result_S18_8118_02_03/",
+    "gtffile": "hsa.mod.gtf",
+    "starref": "StarIndex/",
+    "options": "H"
+}

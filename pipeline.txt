@@ -1,0 +1,4 @@
+# prepare a STAR index folder for GRCh38 as StarIndex
+wget https://raw.githubusercontent.com/gersteinlab/ASTRO/main/Built_GTFs/hsa.mod.gtf.gz
+gunzip hsa.mod.gtf.gz 
+ASTRO S18_8118_02_03.json
