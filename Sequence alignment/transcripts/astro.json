@@ -1,0 +1,16 @@
+{
+    "R1": "sample_2.fq.gz",
+    "R2": "sample_1.fq.gz",
+    "barcode_file": "spatial_barcode_50x50.xls",
+    "PrimerStructure": "AAGCAGTGGTATCAACGCAGAGTGAATGGG_b_A{10}N{150}",
+    "StructureUMI": "GTGGCCGATGTTTCGCATCGGCGTACGACT_10",
+    "StructureBarcode": "12_ATCCACGTGCTTGAGAGGCCAGAGCATTCG:ATCCACGTGCTTGAGAGGCCAGAGCATTCG...GTGGCCGATGTTTCGCATCGGCGTACGACT",
+    "threadnum": 16,
+    "steps": 7,
+    "addlowqreads": "True",
+    "manually_set_barcode_details": "True",
+    "outputfolder": "result_sample/",
+    "gtffile": "hsa.mod.gtf",
+    "starref": "StarIndex/",
+    "options": "H"
+}
