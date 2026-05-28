@@ -1,19 +1,3 @@
-#!/bin/bash
-#SBATCH --partition=<your_partition_name>
-#SBATCH --job-name=<your_project_name>
-#SBATCH --mail-type=END,FAIL
-#SBATCH --mail-user=<your_email>
-#SBATCH --output=fastq_process.%j.out
-#SBATCH --error=fastq_process.%j.err
-#SBATCH --ntasks=1
-#SBATCH --cpus-per-task=5
-#SBATCH --mem=10G
-#SBATCH --time=10:00:00
-
-# Load required modules and activate conda environment
-module load miniconda
-conda activate <your_conda_environment>
-
 # Set project directory
 PROJECT_DIR=/path/to/your/project
 
