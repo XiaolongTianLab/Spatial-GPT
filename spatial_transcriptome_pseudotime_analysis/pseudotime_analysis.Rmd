@@ -1,0 +1,750 @@
+---
+title: "spatial_transcriptome_pseudotime_analysis"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    code_folding: show
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  echo = TRUE,
+  warning = TRUE,
+  message = TRUE,
+  fig.width = 7,
+  fig.height = 5
+)
+```
+
+## Packages
+```{r packages}
+library(Seurat)
+library(monocle3)
+library(SingleCellExperiment)
+library(Matrix)
+library(ggplot2)
+library(pheatmap)
+library(dplyr)
+library(viridis)
+```
+
+## Spatial helper functions
+```{r spatial-helpers}
+# Build a data.frame of spatial coordinates merged with selected metadata columns.
+# Compatible with Seurat v4 (imagerow/imagecol) and v5 (x/y) coordinate formats.
+make_spatial_df <- function(seurat_obj, meta_cols) {
+  coords <- GetTissueCoordinates(seurat_obj)
+  if (all(c("imagerow", "imagecol") %in% colnames(coords))) {
+    coords$sp_x <- coords$imagecol
+    coords$sp_y <- -coords$imagerow
+  } else {
+    coords$sp_x <- coords[["x"]]
+    coords$sp_y <- -coords[["y"]]
+  }
+  coords$cell_id <- rownames(coords)
+  keep_cols <- intersect(meta_cols, colnames(seurat_obj@meta.data))
+  meta_df <- seurat_obj@meta.data[, keep_cols, drop = FALSE]
+  meta_df$cell_id <- rownames(meta_df)
+  merge(coords, meta_df, by = "cell_id", all.x = FALSE)
+}
+
+get_root_pr_nodes <- function(cds, root_celltype,
+                               cell_type_col = "CellType",
+                               reduction     = "UMAP") {
+  is_root <- colData(cds)[[cell_type_col]] == root_celltype
+  if (!any(is_root)) {
+    stop(
+      "get_root_pr_nodes: no cells match root_celltype = '", root_celltype, "'.\n",
+      "  Available types: ",
+      paste(unique(colData(cds)[[cell_type_col]]), collapse = ", ")
+    )
+  }
+
+  closest_vertex <- cds@principal_graph_aux[[reduction]]$pr_graph_cell_proj_closest_vertex
+
+  # Select the modal principal graph node for each partition that contains
+  # root-type cells.  Using the mode (not a random cell) avoids noisy outliers.
+  cell_parts <- partitions(cds)
+  root_parts  <- unique(as.character(cell_parts[is_root]))
+
+  root_nodes <- vapply(root_parts, function(part) {
+    mask       <- is_root & (as.character(cell_parts) == part)
+    node_tally <- table(closest_vertex[mask, 1])
+    node_idx   <- as.integer(names(which.max(node_tally)))
+    paste0("Y_", node_idx)
+  }, character(1))
+
+  message("Root pr_nodes selected:")
+  for (i in seq_along(root_parts)) {
+    message("  partition ", root_parts[i], " -> ", root_nodes[i])
+  }
+
+  root_nodes
+}
+
+pt_cols <- c(
+  "#313695", "#4575B4", "#74ADD1", "#ABD9E9",
+  "#E0F3F8", "#FFFFBF",
+  "#FEE090", "#FDAE61", "#F46D43", "#D73027", "#A50026"
+)
+```
+
+## User inputs
+```{r user-input}
+project_dir <- "."
+rna_rds_path <- "transcriptome.rds"
+sample_id_output <- "sample"
+
+# Root cell type used to initialize pseudotime
+rna_root_celltype <- "root_cell_type"
+
+# Map Seurat cluster IDs to biological annotations
+rna_cluster_celltype_map <- c(
+  "0" = "cell_type_1",
+  "1" = "cell_type_2",
+  "2" = "cell_type_3"
+)
+
+# Colors for annotated cell types
+rna_celltype_colors <- c(
+  "cell_type_1" = "#38498C",
+  "cell_type_2" = "#EB545C",
+  "cell_type_3" = "#5084C2"
+)
+```
+
+## Working directory and output folder
+```{r io}
+setwd(project_dir)
+getwd()
+
+dir.create("cache", showWarnings = FALSE)
+dir.create(file.path("cache", "monocle3_one_sample_SCT"), showWarnings = FALSE)
+out_root <- file.path("cache", "monocle3_one_sample_SCT", sample_id_output)
+dir.create(out_root, recursive = TRUE, showWarnings = FALSE)
+out_root
+
+# Filename prefix for saved RNA outputs
+rna_pfx <- paste0(sample_id_output, "_rna_")
+```
+
+## Load RNA object
+```{r rna-load}
+obj_rna <- readRDS(rna_rds_path)
+obj_rna
+names(obj_rna@assays)
+names(obj_rna@reductions)
+colnames(obj_rna@meta.data)
+```
+
+## RNA matrix From SCT
+```{r rna-matrix}
+# Use raw SCT counts for Monocle3 input.
+# Seurat already stores the filtered cells and the UMAP reduction we will reuse later.
+rna_mat <- GetAssayData(obj_rna, assay = "SCT", layer = "counts")
+dim(rna_mat)
+head(rownames(rna_mat))
+head(colnames(rna_mat))
+```
+
+## RNA metadata
+```{r rna-metadata}
+pd_rna <- obj_rna@meta.data
+pd_rna$cell_id <- colnames(obj_rna)
+rownames(pd_rna) <- colnames(obj_rna)
+pd_rna_all <- pd_rna
+
+if ("seurat_clusters" %in% colnames(pd_rna)) {
+  pd_rna$Cluster <- as.character(pd_rna$seurat_clusters)
+} else {
+  stop("Cannot find seurat_clusters in RNA metadata")
+}
+
+pd_rna_all$Cluster <- pd_rna$Cluster
+
+keep_rna_cells <- rownames(pd_rna)[pd_rna$Cluster %in% names(rna_cluster_celltype_map)]
+if (length(keep_rna_cells) == 0) {
+  stop("No RNA cells remain after filtering by rna_cluster_celltype_map")
+}
+
+obj_rna <- subset(obj_rna, cells = keep_rna_cells)
+rna_mat <- rna_mat[, keep_rna_cells, drop = FALSE]
+pd_rna  <- pd_rna[keep_rna_cells, , drop = FALSE]
+pd_rna$CellType <- unname(rna_cluster_celltype_map[pd_rna$Cluster])
+
+table(pd_rna$Cluster, pd_rna$CellType)
+```
+
+## RNA cluster filter summary
+```{r rna-filter-summary}
+rna_cluster_summary_all <- as.data.frame(table(pd_rna_all$Cluster), stringsAsFactors = FALSE)
+colnames(rna_cluster_summary_all) <- c("Cluster", "Cells_Before_Filter")
+rna_cluster_summary_all$Kept_For_Trajectory <- rna_cluster_summary_all$Cluster %in% names(rna_cluster_celltype_map)
+rna_cluster_summary_all$Assigned_CellType <- ifelse(
+  rna_cluster_summary_all$Kept_For_Trajectory,
+  unname(rna_cluster_celltype_map[rna_cluster_summary_all$Cluster]),
+  "REMOVED"
+)
+
+rna_cluster_summary_kept <- as.data.frame(table(pd_rna$Cluster), stringsAsFactors = FALSE)
+colnames(rna_cluster_summary_kept) <- c("Cluster", "Cells_After_Filter")
+
+rna_cluster_summary <- merge(
+  rna_cluster_summary_all,
+  rna_cluster_summary_kept,
+  by = "Cluster", all.x = TRUE, sort = TRUE
+)
+rna_cluster_summary$Cells_After_Filter[is.na(rna_cluster_summary$Cells_After_Filter)] <- 0
+rna_cluster_summary$Cells_Removed <- rna_cluster_summary$Cells_Before_Filter - rna_cluster_summary$Cells_After_Filter
+
+rna_cluster_summary
+cat("RNA cells before filter:", nrow(pd_rna_all), "\n")
+cat("RNA cells after filter:", nrow(pd_rna), "\n")
+cat("RNA cells removed:", nrow(pd_rna_all) - nrow(pd_rna), "\n")
+```
+
+## RNA color check
+```{r rna-colors}
+missing_rna_colors <- setdiff(unique(pd_rna$CellType), names(rna_celltype_colors))
+if (length(missing_rna_colors) > 0) {
+  stop("RNA cell type colors missing for: ", paste(missing_rna_colors, collapse = ", "))
+}
+rna_celltype_colors
+```
+
+## RNA feature data
+```{r rna-featuredata}
+fd_rna <- data.frame(
+  gene_short_name = rownames(rna_mat),
+  row.names       = rownames(rna_mat),
+  stringsAsFactors = FALSE
+)
+head(fd_rna)
+```
+
+## RNA build Monocle3 cell data set
+```{r rna-cds}
+cds_rna <- new_cell_data_set(
+  expression_data = as(rna_mat, "sparseMatrix"),
+  cell_metadata   = pd_rna,
+  gene_metadata   = fd_rna
+)
+cds_rna
+```
+
+## RNA Use existing seurat UMAP
+```{r rna-umap-from-seurat}
+if (!"umap" %in% names(obj_rna@reductions)) {
+  stop("RNA object does not contain a UMAP reduction")
+}
+
+rna_umap <- Embeddings(obj_rna, reduction = "umap")
+rna_umap <- rna_umap[colnames(cds_rna), , drop = FALSE]
+colnames(rna_umap) <- c("UMAP_1", "UMAP_2")
+
+reducedDims(cds_rna)$UMAP <- rna_umap
+head(reducedDims(cds_rna)$UMAP)
+```
+
+## RNA cluster cells in existing UMAP space
+```{r rna-cluster-cells}
+# Re-cluster the Monocle3 object in the imported UMAP space so that Monocle3
+# can define partitions and graph topology on the same embedding used in Seurat.
+cds_rna <- cluster_cells(cds_rna, reduction_method = "UMAP")
+
+pd_rna$Monocle3_cluster   <- monocle3::clusters(cds_rna)
+pd_rna$Monocle3_partition <- monocle3::partitions(cds_rna)
+
+table(pd_rna$Monocle3_partition)
+```
+
+## RNA learn graph
+```{r rna-learn-graph}
+# Learn the principal graph on the imported UMAP manifold.
+# minimal_branch_len = 10 provides a modest amount of branch smoothing while
+# preserving the overall structure among the three selected cell populations.
+cds_rna <- learn_graph(cds_rna, use_partition = TRUE,
+                         learn_graph_control = list(
+    minimal_branch_len = 10
+  ))
+```
+
+## RNA order cells
+```{r rna-order-cells}
+# ── BIOLOGICAL ROOT HINT ──────────────────────────────────────────────────────
+
+if (rna_root_celltype == "FILL_AFTER_GRAPH") {
+  message(
+    "\n[!] rna_root_celltype = 'FILL_AFTER_GRAPH'.\n",
+    "    order_cells() SKIPPED — pseudotime will be Inf for all cells.\n",
+    "    See the BIOLOGICAL ROOT HINT comment above, then set rna_root_celltype\n",
+    "    in the user-input chunk and re-run.\n"
+  )
+} else {
+  # Derive root principal graph node(s) from the chosen cell type.
+  # get_root_pr_nodes() selects one node per partition, so all partitions
+  # that contain root-type cells will have finite pseudotime.
+  rna_root_nodes <- get_root_pr_nodes(cds_rna, rna_root_celltype)
+  cds_rna <- order_cells(
+    cds_rna,
+    reduction_method = "UMAP",
+    root_pr_nodes    = rna_root_nodes
+  )
+}
+```
+
+## RNA trajectory plots in UMAP space
+```{r rna-plots}
+# Compute pseudotime range for consistent color mapping (finite values only).
+# Falls back to c(0,1) if pseudotime has not been assigned yet.
+pt_rna_finite <- pseudotime(cds_rna)[is.finite(pseudotime(cds_rna))]
+pt_range_rna  <- if (length(pt_rna_finite) > 0) range(pt_rna_finite) else c(0, 1)
+
+# Cell-type plot: branch points ON (structural inspection)
+p_rna_celltype <- plot_cells(
+  cds_rna,
+  color_cells_by          = "CellType",
+  reduction_method        = "UMAP",
+  label_groups_by_cluster = FALSE,
+  label_leaves            = TRUE,
+  label_branch_points     = TRUE,
+  cell_size = 0.8
+) + scale_color_manual(values = rna_celltype_colors)
+
+# Pseudotime plot: clean — all node labels OFF, shared color scale
+p_rna_pseudotime <- plot_cells(
+  cds_rna,
+  color_cells_by          = "pseudotime",
+  reduction_method        = "UMAP",
+  label_groups_by_cluster = FALSE,
+  label_leaves            = FALSE,
+  label_branch_points     = FALSE,
+  label_roots             = FALSE,
+  cell_size = 0.8
+) + scale_color_gradientn(
+      colors   = pt_cols,
+      limits   = pt_range_rna,
+      na.value = "grey80",
+      name = "Pseudotime"
+    )
+
+# Partition plot: intermediate — leaves ON, branch points OFF
+p_rna_partition <- plot_cells(
+  cds_rna,
+  color_cells_by          = "partition",
+  reduction_method        = "UMAP",
+  label_groups_by_cluster = FALSE,
+  label_leaves            = TRUE,
+  label_branch_points     = FALSE,
+  cell_size = 0.8
+)
+
+p_rna_celltype
+p_rna_pseudotime
+p_rna_partition
+```
+
+## RNA trajectory DE
+```{r rna-trajectory-de}
+# Identify genes whose expression changes along the learned principal graph.
+# This is trajectory-associated testing, not a simple cluster-vs-cluster DE test.
+graph_test_rna <- graph_test(
+  cds_rna,
+  neighbor_graph = "principal_graph",
+  cores          = 1
+)
+# Rank by significance first and then by Moran's I so genes with stronger
+# trajectory-structured signal are prioritized for downstream visualization.
+graph_test_rna <- graph_test_rna[order(
+  graph_test_rna$q_value,
+  -graph_test_rna$morans_I,
+  -graph_test_rna$morans_test_statistic
+), ]
+
+head(graph_test_rna)
+```
+
+## RNA significant trajectory transcripts
+```{r rna-sig-transcripts}
+# Keep transcripts with significant trajectory association (FDR < 0.05).
+# Among significant transcripts, larger Moran's I values indicate stronger
+# autocorrelated expression patterns along the trajectory graph.
+sig_genes_rna <- subset(graph_test_rna, !is.na(q_value) & q_value < 0.05)
+sig_genes_rna <- sig_genes_rna[order(
+  sig_genes_rna$q_value,
+  -sig_genes_rna$morans_I,
+  -sig_genes_rna$morans_test_statistic
+), ]
+
+cat("Significant trajectory transcripts (q < 0.05):", nrow(sig_genes_rna), "\n")
+head(sig_genes_rna, 20)
+```
+
+## RNA top transcripts in pseudotime
+```{r rna-pseudotime-heatmap}
+if (rna_root_celltype != "FILL_AFTER_GRAPH" && nrow(sig_genes_rna) > 0) {
+
+  n_top_heatmap_r <- min(50, nrow(sig_genes_rna))
+  top_genes_heat_r <- rownames(sig_genes_rna)[seq_len(n_top_heatmap_r)]
+
+  pt_vals_r <- pseudotime(cds_rna)
+  finite_mask_r <- is.finite(pt_vals_r)
+
+  if (sum(finite_mask_r) < 10) {
+    message("Not enough finite-pseudotime cells for RNA pseudotime heatmap.")
+    p_rna_heatmap <- NULL
+
+  } else {
+
+    pt_finite_r <- pt_vals_r[finite_mask_r]
+    ord_r <- order(pt_finite_r)
+    pt_finite_r <- pt_finite_r[ord_r]
+    cell_ids_r <- names(pt_finite_r)
+
+    # Bin cells along pseudotime to smooth cell-level noise while preserving
+    # local structure across the trajectory.
+    n_bins_r <- 100
+    breaks_r <- seq(min(pt_finite_r), max(pt_finite_r), length.out = n_bins_r + 1)
+    bin_ids_r <- cut(pt_finite_r, breaks = breaks_r, labels = FALSE, include.lowest = TRUE)
+
+    rna_expr_mat <- assay(cds_rna, "counts")
+    common_genes_r <- intersect(top_genes_heat_r, rownames(rna_expr_mat))
+
+    if (length(common_genes_r) > 1 && length(unique(bin_ids_r)) > 1) {
+
+      expr_sub_r <- as.matrix(rna_expr_mat[common_genes_r, cell_ids_r, drop = FALSE])
+
+      # Log-transform counts so highly expressed transcripts do not dominate the heatmap.
+      expr_sub_r <- log1p(expr_sub_r)
+
+      bin_means_r <- sapply(seq_len(n_bins_r), function(b) {
+        cells_b <- which(bin_ids_r == b)
+        if (length(cells_b) == 0) return(rep(NA_real_, length(common_genes_r)))
+        rowMeans(expr_sub_r[, cells_b, drop = FALSE])
+      })
+
+      bin_means_r <- as.matrix(bin_means_r)
+      rownames(bin_means_r) <- common_genes_r
+      colnames(bin_means_r) <- paste0("bin", seq_len(n_bins_r))
+
+      # remove rows that are all NA or flat
+      keep_rows_r <- apply(bin_means_r, 1, function(x) !all(is.na(x)) && sd(x, na.rm = TRUE) > 0)
+      bin_means_r <- bin_means_r[keep_rows_r, , drop = FALSE]
+
+      if (nrow(bin_means_r) == 0) {
+        message("No valid genes remain for RNA pseudotime heatmap.")
+        p_rna_heatmap <- NULL
+      } else {
+
+        # Remove bins with no cells across all transcripts. For occasional missing bins
+        # within a transcript, fill using that transcript's mean across non-missing bins so
+        # sparse sampling does not create artificial white stripes in the heatmap.
+        keep_cols_r <- colSums(!is.na(bin_means_r)) > 0
+        bin_means_r <- bin_means_r[, keep_cols_r, drop = FALSE]
+        for (i in seq_len(nrow(bin_means_r))) {
+          row_na <- is.na(bin_means_r[i, ])
+          if (any(row_na)) {
+            bin_means_r[i, row_na] <- mean(bin_means_r[i, !row_na], na.rm = TRUE)
+          }
+        }
+
+        # Row-center and row-scale each transcript so the heatmap emphasizes relative
+        # temporal patterns rather than absolute expression magnitude.
+        heatmap_mat_r <- t(scale(t(bin_means_r), center = TRUE, scale = TRUE))
+        heatmap_mat_r[is.na(heatmap_mat_r)] <- 0
+
+        # clip extremes for cleaner colors
+        scale_min <- -3
+        scale_max <- 3
+        heatmap_mat_r[heatmap_mat_r < scale_min] <- scale_min
+        heatmap_mat_r[heatmap_mat_r > scale_max] <- scale_max
+
+        # Cluster transcripts by correlation of their pseudotime profiles to identify
+        # broad dynamic modules with similar temporal behavior.
+        row_dist_r <- as.dist((1 - cor(t(heatmap_mat_r))) / 2)
+        row_dist_r[is.na(row_dist_r)] <- 1
+
+        # cluster rows and define modules
+        hc_genes_r <- hclust(row_dist_r, method = "ward.D2")
+        n_modules_r <- min(3, nrow(heatmap_mat_r))
+        gene_mod_r <- cutree(hc_genes_r, k = n_modules_r)
+        ann_row_r <- data.frame(Module = factor(paste0("M", gene_mod_r)))
+        rownames(ann_row_r) <- rownames(heatmap_mat_r)
+
+        # fixed breaks
+        hm_breaks_r <- seq(-3.1, 3.1, by = 0.1)
+
+        # choose a nicer diverging palette
+        hm_cols_r <- colorRampPalette(c("#313695", "#74add1", "#ffffbf", "#f46d43", "#a50026"))(length(hm_breaks_r) - 1)
+
+        short_labels_r <- substr(rownames(heatmap_mat_r), 1, 25)
+        short_labels_r <- make.unique(short_labels_r)
+        
+        p_rna_heatmap <- pheatmap::pheatmap(
+          heatmap_mat_r,
+          cluster_cols = FALSE,
+          cluster_rows = TRUE,
+          clustering_distance_rows = row_dist_r,
+          clustering_method = "ward.D2",
+          annotation_row = ann_row_r,
+          show_colnames = FALSE,
+          show_rownames = TRUE,
+          labels_row = short_labels_r,
+          fontsize_row = 6,
+          border_color = NA,
+          breaks = hm_breaks_r,
+          color = hm_cols_r,
+          main = paste(sample_id_output, "RNA - Pseudotime Heatmap (top", nrow(heatmap_mat_r), "genes)"),
+          silent = TRUE
+        )
+
+        grid::grid.newpage()
+        grid::grid.draw(p_rna_heatmap$gtable)
+      }
+
+    } else {
+      message("Not enough genes/bins for RNA pseudotime heatmap.")
+      p_rna_heatmap <- NULL
+    }
+  }
+
+} else {
+  message("Skipping RNA pseudotime heatmap: root not set or no sig genes.")
+  p_rna_heatmap <- NULL
+}
+
+```
+
+
+## Save RNA Results
+```{r rna-save}
+save_dir_rna <- file.path(out_root, "rna")
+dir.create(save_dir_rna, recursive = TRUE, showWarnings = FALSE)
+
+pdf(file.path(save_dir_rna, paste0(rna_pfx, "umap_trajectory_by_celltype.pdf")), width = 7, height = 5)
+print(p_rna_celltype)
+dev.off()
+
+pdf(file.path(save_dir_rna, paste0(rna_pfx, "umap_trajectory_by_pseudotime.pdf")), width = 7, height = 5)
+print(p_rna_pseudotime)
+dev.off()
+
+pdf(file.path(save_dir_rna, paste0(rna_pfx, "umap_trajectory_by_partition.pdf")), width = 7, height = 5)
+print(p_rna_partition)
+dev.off()
+
+saveRDS(cds_rna, file = file.path(save_dir_rna, paste0(rna_pfx, "cds_rna_monocle3.rds")))
+write.table(graph_test_rna, file = file.path(save_dir_rna, paste0(rna_pfx, "trajectory_DE_graph_test.tsv")),
+            sep = "\t", quote = FALSE, col.names = NA)
+write.table(as.data.frame(colData(cds_rna)), file = file.path(save_dir_rna, paste0(rna_pfx, "cell_metadata.tsv")),
+            sep = "\t", quote = FALSE, col.names = NA)
+write.table(rna_cluster_summary, file = file.path(save_dir_rna, paste0(rna_pfx, "cluster_filter_summary.tsv")),
+            sep = "\t", quote = FALSE, row.names = FALSE)
+
+write.table(sig_genes_rna, file = file.path(save_dir_rna, paste0(rna_pfx, "trajectory_sig_transcripts_q05.tsv")),
+            sep = "\t", quote = FALSE, col.names = NA)
+
+if (!is.null(p_rna_heatmap)) {
+  pdf(file.path(save_dir_rna, paste0(rna_pfx, "pseudotime_heatmap_top_transcripts.pdf")), width = 10, height = 8)
+  grid::grid.draw(p_rna_heatmap$gtable)
+  dev.off()
+}
+```
+
+```{r rna-top-transcript-pseudotime-pdfs}
+if (exists("top_transcripts_heat_r") && length(top_genes_heat_r) > 0) {
+
+  save_dir_rna <- file.path(out_root, "rna")
+  if (!dir.exists(save_dir_rna)) dir.create(save_dir_rna, recursive = TRUE)
+
+  out_dir_r <- file.path(save_dir_rna, paste0(sample_id_output, "_top_transcript_pseudotime_plots"))
+  if (!dir.exists(out_dir_r)) dir.create(out_dir_r, recursive = TRUE)
+
+  filename_cap_r <- 25
+  title_cap_r <- 40
+
+  # use finite-pseudotime cells only
+  pt_vals_r <- pseudotime(cds_rna)
+  finite_mask_r <- is.finite(pt_vals_r)
+
+  if (sum(finite_mask_r) < 10) {
+    message("Not enough finite-pseudotime cells for per-transcript pseudotime plots.")
+  } else {
+
+    cds_rna_finite <- cds_rna[, finite_mask_r]
+
+    # figure out how transcripts are identified in rowData
+    gene_ids_r <- rownames(rowData(cds_rna_finite))
+    gene_short_col_r <- NULL
+    if ("transcript_short_name" %in% colnames(rowData(cds_rna_finite))) {
+      gene_short_col_r <- rowData(cds_rna_finite)$gene_short_name
+    }
+
+    # keep only transcripts that exist in the cds
+    valid_top_genes_r <- c()
+
+    for (g in top_genes_heat_r) {
+      in_rownames <- g %in% gene_ids_r
+      in_shortname <- !is.null(gene_short_col_r) && g %in% gene_short_col_r
+
+      if (in_rownames || in_shortname) {
+        valid_top_genes_r <- c(valid_top_genes_r, g)
+      }
+    }
+
+    valid_top_genes_r <- unique(valid_top_genes_r)
+
+    if (length(valid_top_genes_r) == 0) {
+      message("None of the top transcripts were found in cds_rna.")
+    } else {
+
+      for (ii in seq_along(valid_top_genes_r)) {
+
+        g <- valid_top_genes_r[ii]
+
+        # subset one transcript at a time
+        if (!is.null(gene_short_col_r) && g %in% gene_short_col_r) {
+          gene_mask_r <- rowData(cds_rna_finite)$gene_short_name == g
+        } else {
+          gene_mask_r <- rownames(cds_rna_finite) == g
+        }
+
+        gene_cds_r <- cds_rna_finite[gene_mask_r, ]
+
+        if (nrow(gene_cds_r) == 0) {
+          message("Skipping transcript not found after subsetting: ", g)
+          next
+        }
+
+        # shorter display name for plot title
+        title_g_r <- if (nchar(g) > title_cap_r) {
+          paste0(substr(g, 1, title_cap_r), "...")
+        } else {
+          g
+        }
+
+        # short safe filename + unique numeric prefix
+        short_g_r <- substr(g, 1, filename_cap_r)
+        safe_g_r <- gsub("[^A-Za-z0-9_\\-\\.]", "_", short_g_r)
+        pdf_file_r <- file.path(
+          out_dir_r,
+          paste0(sprintf("%03d", ii), "_", safe_g_r, "_pseudotime.pdf")
+        )
+
+        p_gene_r <- tryCatch({
+          p0 <- plot_genes_in_pseudotime(
+            gene_cds_r,
+            color_cells_by = "CellType",
+            min_expr = 0.5
+          )
+
+          p0 <- p0 +
+            ggplot2::labs(
+              title = paste0("Transcript: ", title_g_r),
+              color = "Cell type"
+            ) +
+            ggplot2::theme(
+              plot.title   = ggplot2::element_text(size = 7, face = "bold"),
+              axis.title.x = ggplot2::element_text(size = 9),
+              axis.title.y = ggplot2::element_text(size = 9),
+              axis.text.x  = ggplot2::element_text(size = 7),
+              axis.text.y  = ggplot2::element_text(size = 7),
+              legend.title = ggplot2::element_text(size = 9),
+              legend.text  = ggplot2::element_text(size = 8),
+              strip.text = ggplot2::element_blank(),
+              strip.background = ggplot2::element_blank(),
+              legend.position = "right"
+            )+
+            ggplot2::scale_color_manual(
+              values = rna_celltype_colors,
+              drop = FALSE
+            )
+
+          p0
+        }, error = function(e) {
+          message("Failed to plot transcript ", g, ": ", e$message)
+          return(NULL)
+        })
+
+        if (!is.null(p_gene_r)) {
+          ggplot2::ggsave(
+            filename = pdf_file_r,
+            plot = p_gene_r,
+            width = 5.5,
+            height = 2.5,
+            units = "in"
+          )
+        }
+      }
+
+      message("Saved per-transcript pseudotime PDFs to: ", out_dir_r)
+    }
+  }
+
+} else {
+  message("Skipping per-transcript pseudotime PDFs: no top transcripts found.")
+}
+```
+
+
+## Project RNA results back to Seurat
+```{r rna-project-back}
+rna_idx <- match(colnames(obj_rna), colnames(cds_rna))
+obj_rna$Monocle3_Pseudotime <- NA_real_
+obj_rna$Monocle3_CellType   <- NA_character_
+obj_rna$Monocle3_Partition  <- NA_character_
+valid_rna <- !is.na(rna_idx)
+obj_rna$Monocle3_Pseudotime[valid_rna] <- pseudotime(cds_rna)[rna_idx[valid_rna]]
+obj_rna$Monocle3_CellType[valid_rna]   <- as.character(colData(cds_rna)$CellType[rna_idx[valid_rna]])
+obj_rna$Monocle3_Partition[valid_rna]  <- as.character(partitions(cds_rna)[rna_idx[valid_rna]])
+obj_rna$Monocle3_Cluster    <- as.factor(monocle3::clusters(cds_rna)[colnames(obj_rna)])
+
+write.table(
+  data.frame(
+    cell_id             = colnames(obj_rna),
+    Monocle3_Pseudotime = obj_rna$Monocle3_Pseudotime,
+    Monocle3_CellType   = obj_rna$Monocle3_CellType,
+    Monocle3_Partition  = obj_rna$Monocle3_Partition,
+    Monocle3_Cluster    = obj_rna$Monocle3_Cluster,
+    stringsAsFactors    = FALSE
+  ),
+  file      = file.path(save_dir_rna, paste0(rna_pfx, "monocle3_projection.tsv")),
+  sep       = "\t",
+  quote     = FALSE,
+  row.names = FALSE
+)
+
+saveRDS(obj_rna, file = file.path(save_dir_rna, paste0(rna_pfx, "obj_rna_with_monocle3.rds")))
+```
+
+## RNA spatial plots
+```{r rna-spatial}
+if (length(obj_rna@images) > 0) {
+
+  p_rna_spatial_pseudotime <- SpatialFeaturePlot(obj_rna, features = "Monocle3_Pseudotime", pt.size.factor = 5) +
+    scale_fill_gradientn(colors = pt_cols, limits = pt_range_rna, na.value = "grey80",name = "Pseudotime")
+
+  p_rna_spatial_partition <- SpatialDimPlot(
+    obj_rna,
+    group.by       = "Monocle3_Partition",
+    label          = TRUE,
+    label.size     = 3,
+    pt.size.factor = 5
+  )
+
+  p_rna_spatial_pseudotime
+  p_rna_spatial_partition
+
+  pdf(file.path(save_dir_rna, paste0(rna_pfx, "spatial_by_pseudotime.pdf")), width = 7, height = 5)
+  print(p_rna_spatial_pseudotime)
+  dev.off()
+
+  pdf(file.path(save_dir_rna, paste0(rna_pfx, "spatial_by_partition.pdf")), width = 7, height = 5)
+  print(p_rna_spatial_partition)
+  dev.off()
+
+} else {
+  message("RNA object does not contain spatial image information. RNA Seurat spatial plots skipped.")
+}
+```
