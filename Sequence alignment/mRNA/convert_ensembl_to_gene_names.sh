@@ -1,13 +1,3 @@
-#!/bin/bash
-#SBATCH --partition=<partition_name>
-#SBATCH --job-name=convert_ensembl_to_gene_names
-#SBATCH --output=logs/%x.%j.out
-#SBATCH --error=logs/%x.%j.err
-#SBATCH --ntasks=1
-#SBATCH --cpus-per-task=8
-#SBATCH --mem=20G
-#SBATCH --time=1:00:00
-
 
 module load miniconda
 conda activate <your_environment>
