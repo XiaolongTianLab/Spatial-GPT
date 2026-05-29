@@ -1,6 +1,6 @@
 # Spatial-GPT 
 
-## Spatial Glycome–Proteome–Transcriptome Co-sequencing with DBiT-GPT and Glycome–Proteome Co-imaging with CODEX-GP
+### Spatial Glycome–Proteome–Transcriptome Co-sequencing with DBiT-GPT and Glycome–Proteome Co-imaging with CODEX-GP
 
 This repository provides code for raw data processing, downstream analysis, and visualization of DBiT-GPT and CODEX-GP datasets. It includes workflows for sequencing-based spatial glycome–proteome–transcriptome analysis with DBiT-GPT, as well as imaging-based glycome–proteome analysis with CODEX-GP.
 
