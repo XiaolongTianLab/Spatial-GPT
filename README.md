@@ -22,7 +22,7 @@ For detailed instructions, please refer to: https://github.com/edicliuyang/DBiT-
 
 For DBiT-GPT, two sequencing libraries are generated: the **glycome/proteome library** and the **transcriptome library**. Both libraries are sequenced on an Illumina NovaSeq 6000 platform using paired-end 150 bp sequencing (PE150).
 
-####FASTQ read structure
+#### FASTQ read structure
 
 The raw DBiT-GPT FASTQ files are structured as follows:
 - **Read 1 (`sample_1.fq.gz`)**: contains the glycan/protein barcode sequence or cDNA sequence.
