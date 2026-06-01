@@ -41,40 +41,40 @@ python fastq_process.py \
     --output sample_R2_processed.fastq.gz
 ```
 
-For the **mRNA library** (transcripts without non-coding RNA), run: sh fastq_process.sh
+For the **mRNA library** (transcripts without non-coding RNA), run: ```sh fastq_process.sh```
 
 For the **total transcriptome library**, no separate FASTQ reformatting step is required. ASTRO v1.1 allows users to specify the barcode and UMI positions in Read 2 directly in the configuration file.
 
 
 ### 3. Sequence alignment
-For the **glycans_proteins**, lectin-derived tags and antibody-derived tags are counted using `CITE-seq-Count`: sh citeseq_count.sh
+For the **glycans_proteins**, lectin-derived tags and antibody-derived tags are counted using CITE-seq-Count: ```sh citeseq_count.sh```
 
-For the mRNA, reads are aligned and counted using the ST pipeline: sh st_pipeline.sh
-After ST pipeline processing, convert Ensembl IDs to gene names using: sh convert_ensembl_to_gene_names.sh
+For the mRNA, reads are aligned and counted using the ST pipeline: `sh st_pipeline.sh`
+After ST pipeline processing, convert Ensembl IDs to gene names using: `sh convert_ensembl_to_gene_names.sh`
 
 For the total transcripts, reads are processed using ASTRO v1.1. First, download and prepare the modified GTF file, and then run ASTRO with the configuration file: ASTRO astro.json
 
 
 ### 4. Glycome, proteome, and transcriptome clustering and visualization
 
-First, generate the glycan and protein expression matrix for downstream analysis with generate_glycan_protein_expression_matrix.R
+First, generate the glycan and protein expression matrix for downstream analysis with `generate_glycan_protein_expression_matrix.R`
 For the glycome data, clustering and visualization are performed using: 
-glycome_clustering.Rmd
+`glycome_clustering.Rmd`
 For the proteome data, clustering and visualization are performed using:
-proteome_clustering.Rmd
+`proteome_clustering.Rmd`
 
 For the transcriptome data, clustering and visualization are performed using:
-transcriptome_clustering.Rmd
+`transcriptome_clustering.Rmd`
 
 
 ### 5. Spatial transcriptome pseudotime analysis
 
 The code for spatial transcriptome pseudotime analysis is provided in:
-pseudotime_analysis.Rmd
+`pseudotime_analysis.Rmd`
 
 ### 6. Integration of spatial transcriptome data with scRNA-seq and snRNA-seq datasets
 
-The code used to integrate the spatial transcriptomic data generated in this study with relevant published single-cell RNA-seq and single-nucleus RNA-seq datasets is provided in: build_merged_RDS.R
+The code used to integrate the spatial transcriptomic data generated in this study with relevant published single-cell RNA-seq and single-nucleus RNA-seq datasets is provided in: `build_merged_RDS.R`
 
 
 
