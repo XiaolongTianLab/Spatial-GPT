@@ -35,9 +35,11 @@ Read 2 needs to be reformatted to extract and concatenate the spatial barcodes a
 
 For the **glycome/proteome library**, run:
 
+```
 python fastq_process.py \
     --input sample_2.fastq.gz \
     --output sample_R2_processed.fastq.gz
+```
 
 For the **mRNA library** (transcripts without non-coding RNA), run: sh fastq_process.sh
 
