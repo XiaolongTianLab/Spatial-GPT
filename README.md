@@ -52,7 +52,7 @@ For the **glycans_proteins**, lectin-derived tags and antibody-derived tags are 
 For the mRNA, reads are aligned and counted using the ST pipeline: `sh st_pipeline.sh`
 After ST pipeline processing, convert Ensembl IDs to gene names using: `sh convert_ensembl_to_gene_names.sh`
 
-For the total transcripts, reads are processed using ASTRO v1.1. First, download and prepare the modified GTF file, and then run ASTRO with the configuration file: ASTRO astro.json
+For the total transcripts, reads are processed using ASTRO v1.1. First, download and prepare the modified GTF file, and then run ASTRO with the configuration file: ASTRO `astro.json`
 
 
 ### 4. Glycome, proteome, and transcriptome clustering and visualization
