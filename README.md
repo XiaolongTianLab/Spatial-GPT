@@ -12,10 +12,10 @@ This repository provides code for raw data processing, downstream analysis, and 
 
 ### 1 Pixel identification
 
-•	Crop the microscope image to the exact DBiT-GPT capture area using Adobe Photoshop or equivalent software.
-•	Convert the cropped image into a binary mask, with tissue shown in black and background shown in white.
-•	Run the MATLAB script `pixel_identification.m`.
-•	The script will generate a `position.txt` file containing the coordinates of tissue-covered pixels for downstream analysis.
+- Crop the microscope image to the exact DBiT-GPT capture area using Adobe Photoshop or equivalent software.
+- Convert the cropped image into a binary mask, with tissue shown in black and background shown in white.
+- Run the MATLAB script `pixel_identification.m`.
+- The script will generate a `position.txt` file containing the coordinates of tissue-covered pixels for downstream analysis.
 For detailed instructions, please refer to: https://github.com/edicliuyang/DBiT-seq_FFPE
 
 
