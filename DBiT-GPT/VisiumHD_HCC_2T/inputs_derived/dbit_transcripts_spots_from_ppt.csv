@@ -1,0 +1,2499 @@
+row,col,cluster_id,region
+0,0,1,Intratumoral fibrous septa
+0,1,1,Intratumoral fibrous septa
+0,2,1,Intratumoral fibrous septa
+0,3,1,Intratumoral fibrous septa
+0,4,1,Intratumoral fibrous septa
+0,5,1,Intratumoral fibrous septa
+0,6,1,Intratumoral fibrous septa
+0,7,1,Intratumoral fibrous septa
+0,8,1,Intratumoral fibrous septa
+0,9,1,Intratumoral fibrous septa
+0,10,1,Intratumoral fibrous septa
+0,11,1,Intratumoral fibrous septa
+0,12,1,Intratumoral fibrous septa
+0,13,1,Intratumoral fibrous septa
+0,14,1,Intratumoral fibrous septa
+0,15,1,Intratumoral fibrous septa
+0,16,1,Intratumoral fibrous septa
+0,17,1,Intratumoral fibrous septa
+0,18,1,Intratumoral fibrous septa
+0,19,1,Intratumoral fibrous septa
+0,20,1,Intratumoral fibrous septa
+0,21,1,Intratumoral fibrous septa
+0,22,1,Intratumoral fibrous septa
+0,23,1,Intratumoral fibrous septa
+0,24,1,Intratumoral fibrous septa
+0,25,1,Intratumoral fibrous septa
+0,26,1,Intratumoral fibrous septa
+0,27,1,Intratumoral fibrous septa
+0,28,1,Intratumoral fibrous septa
+0,29,1,Intratumoral fibrous septa
+0,30,1,Intratumoral fibrous septa
+0,31,1,Intratumoral fibrous septa
+0,32,1,Intratumoral fibrous septa
+0,33,1,Intratumoral fibrous septa
+0,34,1,Intratumoral fibrous septa
+0,35,1,Intratumoral fibrous septa
+0,36,1,Intratumoral fibrous septa
+0,37,1,Intratumoral fibrous septa
+0,38,1,Intratumoral fibrous septa
+0,39,1,Intratumoral fibrous septa
+0,40,1,Intratumoral fibrous septa
+0,41,1,Intratumoral fibrous septa
+0,42,1,Intratumoral fibrous septa
+0,43,1,Intratumoral fibrous septa
+0,44,1,Intratumoral fibrous septa
+0,45,1,Intratumoral fibrous septa
+0,46,1,Intratumoral fibrous septa
+0,47,1,Intratumoral fibrous septa
+0,48,1,Intratumoral fibrous septa
+0,49,1,Intratumoral fibrous septa
+1,0,0,NOS-HCC
+1,1,0,NOS-HCC
+1,2,0,NOS-HCC
+1,3,0,NOS-HCC
+1,4,0,NOS-HCC
+1,5,0,NOS-HCC
+1,6,0,NOS-HCC
+1,7,0,NOS-HCC
+1,8,0,NOS-HCC
+1,9,0,NOS-HCC
+1,10,0,NOS-HCC
+1,11,0,NOS-HCC
+1,12,0,NOS-HCC
+1,13,0,NOS-HCC
+1,14,0,NOS-HCC
+1,15,0,NOS-HCC
+1,16,0,NOS-HCC
+1,17,0,NOS-HCC
+1,18,0,NOS-HCC
+1,19,0,NOS-HCC
+1,20,0,NOS-HCC
+1,21,1,Intratumoral fibrous septa
+1,22,1,Intratumoral fibrous septa
+1,23,1,Intratumoral fibrous septa
+1,24,1,Intratumoral fibrous septa
+1,25,1,Intratumoral fibrous septa
+1,26,0,NOS-HCC
+1,27,0,NOS-HCC
+1,28,0,NOS-HCC
+1,29,0,NOS-HCC
+1,30,0,NOS-HCC
+1,31,0,NOS-HCC
+1,32,0,NOS-HCC
+1,33,0,NOS-HCC
+1,34,0,NOS-HCC
+1,35,0,NOS-HCC
+1,36,4,unlabelled (grey)
+1,37,4,unlabelled (grey)
+1,38,0,NOS-HCC
+1,39,0,NOS-HCC
+1,40,0,NOS-HCC
+1,41,0,NOS-HCC
+1,42,0,NOS-HCC
+1,43,0,NOS-HCC
+1,44,0,NOS-HCC
+1,45,0,NOS-HCC
+1,46,0,NOS-HCC
+1,47,0,NOS-HCC
+1,48,0,NOS-HCC
+1,49,0,NOS-HCC
+2,0,2,SH-HCC
+2,1,0,NOS-HCC
+2,2,0,NOS-HCC
+2,3,0,NOS-HCC
+2,4,0,NOS-HCC
+2,5,0,NOS-HCC
+2,6,0,NOS-HCC
+2,7,0,NOS-HCC
+2,8,0,NOS-HCC
+2,9,0,NOS-HCC
+2,10,0,NOS-HCC
+2,11,0,NOS-HCC
+2,12,0,NOS-HCC
+2,13,0,NOS-HCC
+2,14,0,NOS-HCC
+2,15,0,NOS-HCC
+2,16,0,NOS-HCC
+2,17,0,NOS-HCC
+2,18,0,NOS-HCC
+2,19,0,NOS-HCC
+2,20,0,NOS-HCC
+2,21,1,Intratumoral fibrous septa
+2,22,1,Intratumoral fibrous septa
+2,23,1,Intratumoral fibrous septa
+2,24,1,Intratumoral fibrous septa
+2,25,1,Intratumoral fibrous septa
+2,26,1,Intratumoral fibrous septa
+2,27,1,Intratumoral fibrous septa
+2,28,1,Intratumoral fibrous septa
+2,29,1,Intratumoral fibrous septa
+2,30,0,NOS-HCC
+2,31,1,Intratumoral fibrous septa
+2,32,0,NOS-HCC
+2,33,0,NOS-HCC
+2,34,0,NOS-HCC
+2,35,0,NOS-HCC
+2,36,0,NOS-HCC
+2,37,0,NOS-HCC
+2,38,0,NOS-HCC
+2,39,0,NOS-HCC
+2,40,0,NOS-HCC
+2,41,0,NOS-HCC
+2,42,0,NOS-HCC
+2,43,0,NOS-HCC
+2,44,0,NOS-HCC
+2,45,0,NOS-HCC
+2,46,0,NOS-HCC
+2,47,0,NOS-HCC
+2,48,0,NOS-HCC
+2,49,0,NOS-HCC
+3,0,2,SH-HCC
+3,1,0,NOS-HCC
+3,2,0,NOS-HCC
+3,3,0,NOS-HCC
+3,4,0,NOS-HCC
+3,5,0,NOS-HCC
+3,6,0,NOS-HCC
+3,7,0,NOS-HCC
+3,8,0,NOS-HCC
+3,9,0,NOS-HCC
+3,10,0,NOS-HCC
+3,11,0,NOS-HCC
+3,12,0,NOS-HCC
+3,13,0,NOS-HCC
+3,14,0,NOS-HCC
+3,15,0,NOS-HCC
+3,16,0,NOS-HCC
+3,17,0,NOS-HCC
+3,18,0,NOS-HCC
+3,19,0,NOS-HCC
+3,20,0,NOS-HCC
+3,21,1,Intratumoral fibrous septa
+3,22,1,Intratumoral fibrous septa
+3,23,1,Intratumoral fibrous septa
+3,24,1,Intratumoral fibrous septa
+3,25,0,NOS-HCC
+3,26,0,NOS-HCC
+3,27,0,NOS-HCC
+3,28,1,Intratumoral fibrous septa
+3,29,1,Intratumoral fibrous septa
+3,30,1,Intratumoral fibrous septa
+3,31,0,NOS-HCC
+3,32,0,NOS-HCC
+3,33,0,NOS-HCC
+3,34,0,NOS-HCC
+3,35,0,NOS-HCC
+3,36,0,NOS-HCC
+3,37,0,NOS-HCC
+3,38,0,NOS-HCC
+3,39,0,NOS-HCC
+3,40,0,NOS-HCC
+3,41,0,NOS-HCC
+3,42,0,NOS-HCC
+3,43,0,NOS-HCC
+3,44,0,NOS-HCC
+3,45,0,NOS-HCC
+3,46,0,NOS-HCC
+3,47,0,NOS-HCC
+3,48,0,NOS-HCC
+3,49,0,NOS-HCC
+4,0,2,SH-HCC
+4,1,0,NOS-HCC
+4,2,0,NOS-HCC
+4,3,0,NOS-HCC
+4,4,1,Intratumoral fibrous septa
+4,5,0,NOS-HCC
+4,6,0,NOS-HCC
+4,7,0,NOS-HCC
+4,8,0,NOS-HCC
+4,9,0,NOS-HCC
+4,10,0,NOS-HCC
+4,11,0,NOS-HCC
+4,12,2,SH-HCC
+4,13,0,NOS-HCC
+4,14,0,NOS-HCC
+4,15,1,Intratumoral fibrous septa
+4,16,0,NOS-HCC
+4,17,0,NOS-HCC
+4,18,2,SH-HCC
+4,19,0,NOS-HCC
+4,20,0,NOS-HCC
+4,21,1,Intratumoral fibrous septa
+4,22,1,Intratumoral fibrous septa
+4,23,1,Intratumoral fibrous septa
+4,24,0,NOS-HCC
+4,25,0,NOS-HCC
+4,26,0,NOS-HCC
+4,27,0,NOS-HCC
+4,28,0,NOS-HCC
+4,29,0,NOS-HCC
+4,30,0,NOS-HCC
+4,31,0,NOS-HCC
+4,32,0,NOS-HCC
+4,33,0,NOS-HCC
+4,34,0,NOS-HCC
+4,35,0,NOS-HCC
+4,36,0,NOS-HCC
+4,37,0,NOS-HCC
+4,38,0,NOS-HCC
+4,39,0,NOS-HCC
+4,40,0,NOS-HCC
+4,41,0,NOS-HCC
+4,42,0,NOS-HCC
+4,43,0,NOS-HCC
+4,44,0,NOS-HCC
+4,45,0,NOS-HCC
+4,46,0,NOS-HCC
+4,47,0,NOS-HCC
+4,48,0,NOS-HCC
+4,49,0,NOS-HCC
+5,0,2,SH-HCC
+5,1,0,NOS-HCC
+5,2,0,NOS-HCC
+5,3,1,Intratumoral fibrous septa
+5,4,0,NOS-HCC
+5,5,0,NOS-HCC
+5,6,0,NOS-HCC
+5,7,1,Intratumoral fibrous septa
+5,8,0,NOS-HCC
+5,9,0,NOS-HCC
+5,10,0,NOS-HCC
+5,11,0,NOS-HCC
+5,12,0,NOS-HCC
+5,13,0,NOS-HCC
+5,14,0,NOS-HCC
+5,15,1,Intratumoral fibrous septa
+5,16,0,NOS-HCC
+5,17,0,NOS-HCC
+5,18,1,Intratumoral fibrous septa
+5,19,1,Intratumoral fibrous septa
+5,20,0,NOS-HCC
+5,21,1,Intratumoral fibrous septa
+5,22,1,Intratumoral fibrous septa
+5,23,1,Intratumoral fibrous septa
+5,24,0,NOS-HCC
+5,25,0,NOS-HCC
+5,26,0,NOS-HCC
+5,27,0,NOS-HCC
+5,28,0,NOS-HCC
+5,29,0,NOS-HCC
+5,30,3,Steatotic HCC
+5,31,0,NOS-HCC
+5,32,0,NOS-HCC
+5,33,0,NOS-HCC
+5,34,0,NOS-HCC
+5,35,0,NOS-HCC
+5,36,0,NOS-HCC
+5,37,0,NOS-HCC
+5,38,0,NOS-HCC
+5,39,0,NOS-HCC
+5,40,0,NOS-HCC
+5,41,0,NOS-HCC
+5,42,0,NOS-HCC
+5,43,0,NOS-HCC
+5,44,0,NOS-HCC
+5,45,0,NOS-HCC
+5,46,0,NOS-HCC
+5,47,0,NOS-HCC
+5,48,0,NOS-HCC
+5,49,0,NOS-HCC
+6,0,0,NOS-HCC
+6,1,0,NOS-HCC
+6,2,0,NOS-HCC
+6,3,0,NOS-HCC
+6,4,0,NOS-HCC
+6,5,0,NOS-HCC
+6,6,0,NOS-HCC
+6,7,0,NOS-HCC
+6,8,1,Intratumoral fibrous septa
+6,9,0,NOS-HCC
+6,10,0,NOS-HCC
+6,11,0,NOS-HCC
+6,12,0,NOS-HCC
+6,13,0,NOS-HCC
+6,14,0,NOS-HCC
+6,15,1,Intratumoral fibrous septa
+6,16,1,Intratumoral fibrous septa
+6,17,0,NOS-HCC
+6,18,1,Intratumoral fibrous septa
+6,19,1,Intratumoral fibrous septa
+6,20,4,unlabelled (grey)
+6,21,1,Intratumoral fibrous septa
+6,22,1,Intratumoral fibrous septa
+6,23,1,Intratumoral fibrous septa
+6,24,0,NOS-HCC
+6,25,4,unlabelled (grey)
+6,26,0,NOS-HCC
+6,27,0,NOS-HCC
+6,28,0,NOS-HCC
+6,29,0,NOS-HCC
+6,30,0,NOS-HCC
+6,31,0,NOS-HCC
+6,32,0,NOS-HCC
+6,33,0,NOS-HCC
+6,34,1,Intratumoral fibrous septa
+6,35,1,Intratumoral fibrous septa
+6,36,1,Intratumoral fibrous septa
+6,37,0,NOS-HCC
+6,38,0,NOS-HCC
+6,39,0,NOS-HCC
+6,40,0,NOS-HCC
+6,41,0,NOS-HCC
+6,42,0,NOS-HCC
+6,44,0,NOS-HCC
+6,45,0,NOS-HCC
+6,46,0,NOS-HCC
+6,47,0,NOS-HCC
+6,48,4,unlabelled (grey)
+6,49,0,NOS-HCC
+7,0,0,NOS-HCC
+7,1,0,NOS-HCC
+7,2,0,NOS-HCC
+7,3,0,NOS-HCC
+7,4,0,NOS-HCC
+7,5,0,NOS-HCC
+7,6,0,NOS-HCC
+7,7,0,NOS-HCC
+7,8,0,NOS-HCC
+7,9,0,NOS-HCC
+7,10,0,NOS-HCC
+7,11,0,NOS-HCC
+7,12,0,NOS-HCC
+7,13,0,NOS-HCC
+7,14,0,NOS-HCC
+7,15,1,Intratumoral fibrous septa
+7,16,1,Intratumoral fibrous septa
+7,17,1,Intratumoral fibrous septa
+7,18,1,Intratumoral fibrous septa
+7,19,0,NOS-HCC
+7,20,2,SH-HCC
+7,21,1,Intratumoral fibrous septa
+7,22,1,Intratumoral fibrous septa
+7,23,1,Intratumoral fibrous septa
+7,24,0,NOS-HCC
+7,25,0,NOS-HCC
+7,26,0,NOS-HCC
+7,27,0,NOS-HCC
+7,28,0,NOS-HCC
+7,29,0,NOS-HCC
+7,30,0,NOS-HCC
+7,31,0,NOS-HCC
+7,32,0,NOS-HCC
+7,33,0,NOS-HCC
+7,34,0,NOS-HCC
+7,35,1,Intratumoral fibrous septa
+7,36,1,Intratumoral fibrous septa
+7,37,4,unlabelled (grey)
+7,38,1,Intratumoral fibrous septa
+7,39,0,NOS-HCC
+7,40,0,NOS-HCC
+7,41,0,NOS-HCC
+7,42,0,NOS-HCC
+7,43,0,NOS-HCC
+7,44,0,NOS-HCC
+7,45,1,Intratumoral fibrous septa
+7,46,0,NOS-HCC
+7,47,0,NOS-HCC
+7,48,0,NOS-HCC
+7,49,1,Intratumoral fibrous septa
+8,0,0,NOS-HCC
+8,1,0,NOS-HCC
+8,2,0,NOS-HCC
+8,3,0,NOS-HCC
+8,4,0,NOS-HCC
+8,5,0,NOS-HCC
+8,6,0,NOS-HCC
+8,7,0,NOS-HCC
+8,8,0,NOS-HCC
+8,9,0,NOS-HCC
+8,10,0,NOS-HCC
+8,11,0,NOS-HCC
+8,12,0,NOS-HCC
+8,13,0,NOS-HCC
+8,14,0,NOS-HCC
+8,15,1,Intratumoral fibrous septa
+8,16,1,Intratumoral fibrous septa
+8,17,1,Intratumoral fibrous septa
+8,18,1,Intratumoral fibrous septa
+8,19,0,NOS-HCC
+8,20,1,Intratumoral fibrous septa
+8,21,1,Intratumoral fibrous septa
+8,22,1,Intratumoral fibrous septa
+8,23,0,NOS-HCC
+8,24,0,NOS-HCC
+8,25,0,NOS-HCC
+8,26,0,NOS-HCC
+8,27,0,NOS-HCC
+8,28,0,NOS-HCC
+8,29,0,NOS-HCC
+8,30,0,NOS-HCC
+8,31,0,NOS-HCC
+8,32,0,NOS-HCC
+8,33,0,NOS-HCC
+8,34,0,NOS-HCC
+8,35,1,Intratumoral fibrous septa
+8,36,1,Intratumoral fibrous septa
+8,37,4,unlabelled (grey)
+8,38,1,Intratumoral fibrous septa
+8,39,1,Intratumoral fibrous septa
+8,40,1,Intratumoral fibrous septa
+8,41,1,Intratumoral fibrous septa
+8,42,1,Intratumoral fibrous septa
+8,43,1,Intratumoral fibrous septa
+8,44,1,Intratumoral fibrous septa
+8,45,1,Intratumoral fibrous septa
+8,46,1,Intratumoral fibrous septa
+8,47,0,NOS-HCC
+8,48,0,NOS-HCC
+8,49,1,Intratumoral fibrous septa
+9,0,0,NOS-HCC
+9,1,0,NOS-HCC
+9,2,0,NOS-HCC
+9,3,0,NOS-HCC
+9,4,0,NOS-HCC
+9,5,0,NOS-HCC
+9,6,0,NOS-HCC
+9,7,0,NOS-HCC
+9,8,0,NOS-HCC
+9,9,0,NOS-HCC
+9,10,0,NOS-HCC
+9,11,0,NOS-HCC
+9,12,0,NOS-HCC
+9,13,0,NOS-HCC
+9,14,0,NOS-HCC
+9,15,0,NOS-HCC
+9,16,1,Intratumoral fibrous septa
+9,17,1,Intratumoral fibrous septa
+9,18,1,Intratumoral fibrous septa
+9,19,1,Intratumoral fibrous septa
+9,20,1,Intratumoral fibrous septa
+9,21,1,Intratumoral fibrous septa
+9,22,0,NOS-HCC
+9,23,0,NOS-HCC
+9,24,0,NOS-HCC
+9,25,0,NOS-HCC
+9,26,0,NOS-HCC
+9,27,0,NOS-HCC
+9,28,0,NOS-HCC
+9,29,0,NOS-HCC
+9,30,0,NOS-HCC
+9,31,0,NOS-HCC
+9,32,0,NOS-HCC
+9,33,0,NOS-HCC
+9,34,0,NOS-HCC
+9,35,0,NOS-HCC
+9,36,1,Intratumoral fibrous septa
+9,37,1,Intratumoral fibrous septa
+9,38,1,Intratumoral fibrous septa
+9,39,1,Intratumoral fibrous septa
+9,40,1,Intratumoral fibrous septa
+9,41,1,Intratumoral fibrous septa
+9,42,1,Intratumoral fibrous septa
+9,43,1,Intratumoral fibrous septa
+9,44,1,Intratumoral fibrous septa
+9,45,1,Intratumoral fibrous septa
+9,46,1,Intratumoral fibrous septa
+9,47,1,Intratumoral fibrous septa
+9,48,1,Intratumoral fibrous septa
+9,49,1,Intratumoral fibrous septa
+10,0,2,SH-HCC
+10,1,0,NOS-HCC
+10,2,0,NOS-HCC
+10,3,0,NOS-HCC
+10,4,0,NOS-HCC
+10,5,0,NOS-HCC
+10,6,0,NOS-HCC
+10,7,1,Intratumoral fibrous septa
+10,8,0,NOS-HCC
+10,9,0,NOS-HCC
+10,10,0,NOS-HCC
+10,11,0,NOS-HCC
+10,12,0,NOS-HCC
+10,13,0,NOS-HCC
+10,14,0,NOS-HCC
+10,15,0,NOS-HCC
+10,16,1,Intratumoral fibrous septa
+10,17,1,Intratumoral fibrous septa
+10,18,1,Intratumoral fibrous septa
+10,19,1,Intratumoral fibrous septa
+10,20,1,Intratumoral fibrous septa
+10,21,0,NOS-HCC
+10,22,0,NOS-HCC
+10,23,0,NOS-HCC
+10,24,0,NOS-HCC
+10,25,0,NOS-HCC
+10,26,0,NOS-HCC
+10,27,0,NOS-HCC
+10,28,0,NOS-HCC
+10,29,0,NOS-HCC
+10,30,0,NOS-HCC
+10,31,0,NOS-HCC
+10,32,0,NOS-HCC
+10,33,0,NOS-HCC
+10,34,0,NOS-HCC
+10,35,0,NOS-HCC
+10,36,1,Intratumoral fibrous septa
+10,37,1,Intratumoral fibrous septa
+10,38,1,Intratumoral fibrous septa
+10,39,1,Intratumoral fibrous septa
+10,40,1,Intratumoral fibrous septa
+10,41,1,Intratumoral fibrous septa
+10,42,1,Intratumoral fibrous septa
+10,43,1,Intratumoral fibrous septa
+10,44,1,Intratumoral fibrous septa
+10,45,1,Intratumoral fibrous septa
+10,46,1,Intratumoral fibrous septa
+10,47,1,Intratumoral fibrous septa
+10,48,1,Intratumoral fibrous septa
+10,49,1,Intratumoral fibrous septa
+11,0,2,SH-HCC
+11,1,0,NOS-HCC
+11,2,0,NOS-HCC
+11,3,0,NOS-HCC
+11,4,0,NOS-HCC
+11,5,0,NOS-HCC
+11,6,0,NOS-HCC
+11,7,0,NOS-HCC
+11,8,0,NOS-HCC
+11,9,0,NOS-HCC
+11,10,0,NOS-HCC
+11,11,0,NOS-HCC
+11,12,0,NOS-HCC
+11,13,0,NOS-HCC
+11,14,0,NOS-HCC
+11,15,0,NOS-HCC
+11,16,0,NOS-HCC
+11,17,1,Intratumoral fibrous septa
+11,18,1,Intratumoral fibrous septa
+11,19,1,Intratumoral fibrous septa
+11,20,0,NOS-HCC
+11,21,0,NOS-HCC
+11,22,0,NOS-HCC
+11,23,0,NOS-HCC
+11,24,0,NOS-HCC
+11,25,0,NOS-HCC
+11,26,0,NOS-HCC
+11,27,0,NOS-HCC
+11,28,0,NOS-HCC
+11,29,0,NOS-HCC
+11,30,0,NOS-HCC
+11,31,0,NOS-HCC
+11,32,0,NOS-HCC
+11,33,0,NOS-HCC
+11,34,0,NOS-HCC
+11,35,0,NOS-HCC
+11,36,1,Intratumoral fibrous septa
+11,37,1,Intratumoral fibrous septa
+11,38,1,Intratumoral fibrous septa
+11,39,1,Intratumoral fibrous septa
+11,40,1,Intratumoral fibrous septa
+11,41,1,Intratumoral fibrous septa
+11,42,2,SH-HCC
+11,43,2,SH-HCC
+11,44,2,SH-HCC
+11,45,1,Intratumoral fibrous septa
+11,46,1,Intratumoral fibrous septa
+11,47,1,Intratumoral fibrous septa
+11,48,1,Intratumoral fibrous septa
+11,49,1,Intratumoral fibrous septa
+12,0,2,SH-HCC
+12,1,2,SH-HCC
+12,2,0,NOS-HCC
+12,3,0,NOS-HCC
+12,4,0,NOS-HCC
+12,5,0,NOS-HCC
+12,6,4,unlabelled (grey)
+12,7,0,NOS-HCC
+12,8,1,Intratumoral fibrous septa
+12,9,0,NOS-HCC
+12,10,0,NOS-HCC
+12,11,0,NOS-HCC
+12,12,0,NOS-HCC
+12,13,0,NOS-HCC
+12,14,0,NOS-HCC
+12,15,4,unlabelled (grey)
+12,16,0,NOS-HCC
+12,17,1,Intratumoral fibrous septa
+12,18,1,Intratumoral fibrous septa
+12,19,1,Intratumoral fibrous septa
+12,20,4,unlabelled (grey)
+12,21,0,NOS-HCC
+12,22,0,NOS-HCC
+12,23,0,NOS-HCC
+12,24,0,NOS-HCC
+12,25,0,NOS-HCC
+12,26,0,NOS-HCC
+12,27,0,NOS-HCC
+12,28,0,NOS-HCC
+12,29,1,Intratumoral fibrous septa
+12,30,4,unlabelled (grey)
+12,31,4,unlabelled (grey)
+12,32,4,unlabelled (grey)
+12,33,0,NOS-HCC
+12,34,0,NOS-HCC
+12,35,0,NOS-HCC
+12,36,4,unlabelled (grey)
+12,37,4,unlabelled (grey)
+12,38,1,Intratumoral fibrous septa
+12,39,2,SH-HCC
+12,40,1,Intratumoral fibrous septa
+12,41,1,Intratumoral fibrous septa
+12,42,2,SH-HCC
+12,43,2,SH-HCC
+12,44,2,SH-HCC
+12,45,2,SH-HCC
+12,46,1,Intratumoral fibrous septa
+12,47,1,Intratumoral fibrous septa
+12,48,1,Intratumoral fibrous septa
+12,49,1,Intratumoral fibrous septa
+13,0,2,SH-HCC
+13,1,2,SH-HCC
+13,2,0,NOS-HCC
+13,3,0,NOS-HCC
+13,4,0,NOS-HCC
+13,5,0,NOS-HCC
+13,6,0,NOS-HCC
+13,7,0,NOS-HCC
+13,8,0,NOS-HCC
+13,9,0,NOS-HCC
+13,10,0,NOS-HCC
+13,11,0,NOS-HCC
+13,12,0,NOS-HCC
+13,13,0,NOS-HCC
+13,14,0,NOS-HCC
+13,15,0,NOS-HCC
+13,16,0,NOS-HCC
+13,17,1,Intratumoral fibrous septa
+13,18,1,Intratumoral fibrous septa
+13,19,0,NOS-HCC
+13,20,4,unlabelled (grey)
+13,21,0,NOS-HCC
+13,22,0,NOS-HCC
+13,23,0,NOS-HCC
+13,24,4,unlabelled (grey)
+13,25,4,unlabelled (grey)
+13,26,0,NOS-HCC
+13,27,0,NOS-HCC
+13,28,0,NOS-HCC
+13,29,0,NOS-HCC
+13,30,0,NOS-HCC
+13,31,0,NOS-HCC
+13,32,0,NOS-HCC
+13,33,0,NOS-HCC
+13,34,0,NOS-HCC
+13,35,1,Intratumoral fibrous septa
+13,36,1,Intratumoral fibrous septa
+13,37,2,SH-HCC
+13,38,2,SH-HCC
+13,39,2,SH-HCC
+13,40,2,SH-HCC
+13,41,2,SH-HCC
+13,42,2,SH-HCC
+13,43,2,SH-HCC
+13,44,2,SH-HCC
+13,45,2,SH-HCC
+13,46,1,Intratumoral fibrous septa
+13,47,0,NOS-HCC
+13,48,0,NOS-HCC
+13,49,0,NOS-HCC
+14,0,2,SH-HCC
+14,1,0,NOS-HCC
+14,2,0,NOS-HCC
+14,3,0,NOS-HCC
+14,4,0,NOS-HCC
+14,5,0,NOS-HCC
+14,6,1,Intratumoral fibrous septa
+14,7,1,Intratumoral fibrous septa
+14,8,0,NOS-HCC
+14,9,0,NOS-HCC
+14,10,0,NOS-HCC
+14,11,0,NOS-HCC
+14,12,0,NOS-HCC
+14,13,0,NOS-HCC
+14,14,0,NOS-HCC
+14,15,0,NOS-HCC
+14,16,1,Intratumoral fibrous septa
+14,17,1,Intratumoral fibrous septa
+14,18,1,Intratumoral fibrous septa
+14,19,0,NOS-HCC
+14,20,0,NOS-HCC
+14,21,0,NOS-HCC
+14,22,0,NOS-HCC
+14,23,0,NOS-HCC
+14,24,0,NOS-HCC
+14,25,0,NOS-HCC
+14,26,0,NOS-HCC
+14,27,0,NOS-HCC
+14,28,0,NOS-HCC
+14,29,0,NOS-HCC
+14,30,0,NOS-HCC
+14,31,0,NOS-HCC
+14,32,0,NOS-HCC
+14,33,0,NOS-HCC
+14,34,1,Intratumoral fibrous septa
+14,35,1,Intratumoral fibrous septa
+14,36,2,SH-HCC
+14,37,2,SH-HCC
+14,38,2,SH-HCC
+14,39,2,SH-HCC
+14,40,2,SH-HCC
+14,41,2,SH-HCC
+14,42,2,SH-HCC
+14,43,2,SH-HCC
+14,44,2,SH-HCC
+14,45,2,SH-HCC
+14,46,1,Intratumoral fibrous septa
+14,47,0,NOS-HCC
+14,48,0,NOS-HCC
+14,49,0,NOS-HCC
+15,0,2,SH-HCC
+15,1,2,SH-HCC
+15,2,2,SH-HCC
+15,3,0,NOS-HCC
+15,4,0,NOS-HCC
+15,5,0,NOS-HCC
+15,6,0,NOS-HCC
+15,7,0,NOS-HCC
+15,8,0,NOS-HCC
+15,9,0,NOS-HCC
+15,10,0,NOS-HCC
+15,11,0,NOS-HCC
+15,12,0,NOS-HCC
+15,13,0,NOS-HCC
+15,14,0,NOS-HCC
+15,15,0,NOS-HCC
+15,16,0,NOS-HCC
+15,17,1,Intratumoral fibrous septa
+15,18,1,Intratumoral fibrous septa
+15,19,1,Intratumoral fibrous septa
+15,20,0,NOS-HCC
+15,21,0,NOS-HCC
+15,22,0,NOS-HCC
+15,23,0,NOS-HCC
+15,24,4,unlabelled (grey)
+15,25,0,NOS-HCC
+15,26,0,NOS-HCC
+15,27,0,NOS-HCC
+15,28,0,NOS-HCC
+15,29,0,NOS-HCC
+15,30,0,NOS-HCC
+15,31,0,NOS-HCC
+15,32,4,unlabelled (grey)
+15,33,0,NOS-HCC
+15,34,1,Intratumoral fibrous septa
+15,35,1,Intratumoral fibrous septa
+15,36,2,SH-HCC
+15,37,2,SH-HCC
+15,38,2,SH-HCC
+15,39,2,SH-HCC
+15,40,2,SH-HCC
+15,41,2,SH-HCC
+15,42,2,SH-HCC
+15,43,2,SH-HCC
+15,44,2,SH-HCC
+15,45,2,SH-HCC
+15,46,0,NOS-HCC
+15,47,0,NOS-HCC
+15,48,0,NOS-HCC
+15,49,0,NOS-HCC
+16,0,2,SH-HCC
+16,1,2,SH-HCC
+16,2,2,SH-HCC
+16,3,0,NOS-HCC
+16,4,2,SH-HCC
+16,5,0,NOS-HCC
+16,6,0,NOS-HCC
+16,7,0,NOS-HCC
+16,8,0,NOS-HCC
+16,9,0,NOS-HCC
+16,10,0,NOS-HCC
+16,11,0,NOS-HCC
+16,12,0,NOS-HCC
+16,13,0,NOS-HCC
+16,14,0,NOS-HCC
+16,15,1,Intratumoral fibrous septa
+16,16,1,Intratumoral fibrous septa
+16,17,1,Intratumoral fibrous septa
+16,18,1,Intratumoral fibrous septa
+16,19,1,Intratumoral fibrous septa
+16,20,1,Intratumoral fibrous septa
+16,21,0,NOS-HCC
+16,22,0,NOS-HCC
+16,23,0,NOS-HCC
+16,24,1,Intratumoral fibrous septa
+16,25,0,NOS-HCC
+16,26,0,NOS-HCC
+16,27,0,NOS-HCC
+16,28,1,Intratumoral fibrous septa
+16,29,1,Intratumoral fibrous septa
+16,30,1,Intratumoral fibrous septa
+16,31,1,Intratumoral fibrous septa
+16,32,1,Intratumoral fibrous septa
+16,33,1,Intratumoral fibrous septa
+16,34,1,Intratumoral fibrous septa
+16,35,1,Intratumoral fibrous septa
+16,36,2,SH-HCC
+16,37,2,SH-HCC
+16,38,2,SH-HCC
+16,39,2,SH-HCC
+16,40,2,SH-HCC
+16,41,2,SH-HCC
+16,42,2,SH-HCC
+16,43,2,SH-HCC
+16,44,2,SH-HCC
+16,45,2,SH-HCC
+16,46,0,NOS-HCC
+16,47,0,NOS-HCC
+16,48,0,NOS-HCC
+16,49,0,NOS-HCC
+17,0,2,SH-HCC
+17,1,2,SH-HCC
+17,2,2,SH-HCC
+17,3,2,SH-HCC
+17,4,2,SH-HCC
+17,5,1,Intratumoral fibrous septa
+17,6,0,NOS-HCC
+17,7,0,NOS-HCC
+17,8,0,NOS-HCC
+17,9,0,NOS-HCC
+17,10,0,NOS-HCC
+17,11,0,NOS-HCC
+17,12,0,NOS-HCC
+17,13,1,Intratumoral fibrous septa
+17,14,1,Intratumoral fibrous septa
+17,15,4,unlabelled (grey)
+17,16,1,Intratumoral fibrous septa
+17,17,1,Intratumoral fibrous septa
+17,18,1,Intratumoral fibrous septa
+17,19,1,Intratumoral fibrous septa
+17,20,4,unlabelled (grey)
+17,21,1,Intratumoral fibrous septa
+17,22,1,Intratumoral fibrous septa
+17,23,1,Intratumoral fibrous septa
+17,24,4,unlabelled (grey)
+17,25,0,NOS-HCC
+17,26,0,NOS-HCC
+17,27,0,NOS-HCC
+17,28,1,Intratumoral fibrous septa
+17,29,1,Intratumoral fibrous septa
+17,30,1,Intratumoral fibrous septa
+17,31,1,Intratumoral fibrous septa
+17,32,4,unlabelled (grey)
+17,33,4,unlabelled (grey)
+17,34,1,Intratumoral fibrous septa
+17,35,1,Intratumoral fibrous septa
+17,36,4,unlabelled (grey)
+17,37,4,unlabelled (grey)
+17,38,2,SH-HCC
+17,39,2,SH-HCC
+17,40,2,SH-HCC
+17,41,2,SH-HCC
+17,42,2,SH-HCC
+17,43,2,SH-HCC
+17,44,2,SH-HCC
+17,45,0,NOS-HCC
+17,46,0,NOS-HCC
+17,47,0,NOS-HCC
+17,48,0,NOS-HCC
+17,49,0,NOS-HCC
+18,0,2,SH-HCC
+18,1,2,SH-HCC
+18,2,2,SH-HCC
+18,3,2,SH-HCC
+18,4,0,NOS-HCC
+18,5,2,SH-HCC
+18,6,1,Intratumoral fibrous septa
+18,7,1,Intratumoral fibrous septa
+18,8,1,Intratumoral fibrous septa
+18,9,0,NOS-HCC
+18,10,0,NOS-HCC
+18,11,0,NOS-HCC
+18,12,0,NOS-HCC
+18,13,1,Intratumoral fibrous septa
+18,14,1,Intratumoral fibrous septa
+18,15,1,Intratumoral fibrous septa
+18,16,1,Intratumoral fibrous septa
+18,17,1,Intratumoral fibrous septa
+18,18,1,Intratumoral fibrous septa
+18,19,0,NOS-HCC
+18,20,4,unlabelled (grey)
+18,21,0,NOS-HCC
+18,22,0,NOS-HCC
+18,23,0,NOS-HCC
+18,24,4,unlabelled (grey)
+18,25,4,unlabelled (grey)
+18,26,1,Intratumoral fibrous septa
+18,27,1,Intratumoral fibrous septa
+18,28,1,Intratumoral fibrous septa
+18,29,1,Intratumoral fibrous septa
+18,30,1,Intratumoral fibrous septa
+18,31,1,Intratumoral fibrous septa
+18,32,4,unlabelled (grey)
+18,33,1,Intratumoral fibrous septa
+18,34,1,Intratumoral fibrous septa
+18,35,1,Intratumoral fibrous septa
+18,36,2,SH-HCC
+18,37,2,SH-HCC
+18,38,2,SH-HCC
+18,39,2,SH-HCC
+18,40,2,SH-HCC
+18,41,2,SH-HCC
+18,42,2,SH-HCC
+18,43,0,NOS-HCC
+18,44,0,NOS-HCC
+18,45,0,NOS-HCC
+18,46,0,NOS-HCC
+18,47,0,NOS-HCC
+18,48,0,NOS-HCC
+18,49,0,NOS-HCC
+19,0,2,SH-HCC
+19,1,2,SH-HCC
+19,2,2,SH-HCC
+19,3,2,SH-HCC
+19,4,2,SH-HCC
+19,5,2,SH-HCC
+19,6,1,Intratumoral fibrous septa
+19,7,1,Intratumoral fibrous septa
+19,8,1,Intratumoral fibrous septa
+19,9,0,NOS-HCC
+19,10,0,NOS-HCC
+19,11,0,NOS-HCC
+19,12,1,Intratumoral fibrous septa
+19,13,1,Intratumoral fibrous septa
+19,14,1,Intratumoral fibrous septa
+19,15,1,Intratumoral fibrous septa
+19,16,1,Intratumoral fibrous septa
+19,17,1,Intratumoral fibrous septa
+19,18,1,Intratumoral fibrous septa
+19,19,1,Intratumoral fibrous septa
+19,20,0,NOS-HCC
+19,21,0,NOS-HCC
+19,22,0,NOS-HCC
+19,23,0,NOS-HCC
+19,24,0,NOS-HCC
+19,25,1,Intratumoral fibrous septa
+19,26,1,Intratumoral fibrous septa
+19,27,1,Intratumoral fibrous septa
+19,28,1,Intratumoral fibrous septa
+19,29,1,Intratumoral fibrous septa
+19,30,1,Intratumoral fibrous septa
+19,31,1,Intratumoral fibrous septa
+19,32,1,Intratumoral fibrous septa
+19,33,1,Intratumoral fibrous septa
+19,34,1,Intratumoral fibrous septa
+19,35,1,Intratumoral fibrous septa
+19,36,2,SH-HCC
+19,37,2,SH-HCC
+19,38,2,SH-HCC
+19,39,2,SH-HCC
+19,40,2,SH-HCC
+19,41,1,Intratumoral fibrous septa
+19,42,0,NOS-HCC
+19,43,0,NOS-HCC
+19,44,0,NOS-HCC
+19,45,0,NOS-HCC
+19,46,0,NOS-HCC
+19,47,0,NOS-HCC
+19,48,0,NOS-HCC
+19,49,2,SH-HCC
+20,0,2,SH-HCC
+20,1,2,SH-HCC
+20,2,2,SH-HCC
+20,3,2,SH-HCC
+20,4,2,SH-HCC
+20,5,2,SH-HCC
+20,6,2,SH-HCC
+20,7,1,Intratumoral fibrous septa
+20,8,1,Intratumoral fibrous septa
+20,9,1,Intratumoral fibrous septa
+20,10,1,Intratumoral fibrous septa
+20,11,1,Intratumoral fibrous septa
+20,12,1,Intratumoral fibrous septa
+20,13,1,Intratumoral fibrous septa
+20,14,1,Intratumoral fibrous septa
+20,15,1,Intratumoral fibrous septa
+20,16,1,Intratumoral fibrous septa
+20,17,1,Intratumoral fibrous septa
+20,18,1,Intratumoral fibrous septa
+20,19,0,NOS-HCC
+20,20,0,NOS-HCC
+20,21,0,NOS-HCC
+20,22,0,NOS-HCC
+20,23,0,NOS-HCC
+20,24,0,NOS-HCC
+20,25,0,NOS-HCC
+20,26,0,NOS-HCC
+20,27,1,Intratumoral fibrous septa
+20,28,1,Intratumoral fibrous septa
+20,29,1,Intratumoral fibrous septa
+20,30,0,NOS-HCC
+20,31,1,Intratumoral fibrous septa
+20,32,1,Intratumoral fibrous septa
+20,33,1,Intratumoral fibrous septa
+20,34,1,Intratumoral fibrous septa
+20,35,1,Intratumoral fibrous septa
+20,36,1,Intratumoral fibrous septa
+20,37,1,Intratumoral fibrous septa
+20,38,0,NOS-HCC
+20,39,0,NOS-HCC
+20,40,0,NOS-HCC
+20,41,0,NOS-HCC
+20,42,0,NOS-HCC
+20,43,0,NOS-HCC
+20,44,0,NOS-HCC
+20,45,0,NOS-HCC
+20,46,0,NOS-HCC
+20,47,0,NOS-HCC
+20,48,0,NOS-HCC
+20,49,0,NOS-HCC
+21,0,2,SH-HCC
+21,1,2,SH-HCC
+21,2,2,SH-HCC
+21,3,2,SH-HCC
+21,4,2,SH-HCC
+21,5,2,SH-HCC
+21,6,2,SH-HCC
+21,7,1,Intratumoral fibrous septa
+21,8,1,Intratumoral fibrous septa
+21,9,1,Intratumoral fibrous septa
+21,10,1,Intratumoral fibrous septa
+21,11,1,Intratumoral fibrous septa
+21,12,1,Intratumoral fibrous septa
+21,13,1,Intratumoral fibrous septa
+21,14,1,Intratumoral fibrous septa
+21,15,1,Intratumoral fibrous septa
+21,16,1,Intratumoral fibrous septa
+21,17,1,Intratumoral fibrous septa
+21,18,1,Intratumoral fibrous septa
+21,19,0,NOS-HCC
+21,20,0,NOS-HCC
+21,21,0,NOS-HCC
+21,22,0,NOS-HCC
+21,23,0,NOS-HCC
+21,24,0,NOS-HCC
+21,25,0,NOS-HCC
+21,26,0,NOS-HCC
+21,27,0,NOS-HCC
+21,28,0,NOS-HCC
+21,29,1,Intratumoral fibrous septa
+21,30,1,Intratumoral fibrous septa
+21,31,1,Intratumoral fibrous septa
+21,32,1,Intratumoral fibrous septa
+21,33,1,Intratumoral fibrous septa
+21,34,1,Intratumoral fibrous septa
+21,35,1,Intratumoral fibrous septa
+21,36,1,Intratumoral fibrous septa
+21,37,1,Intratumoral fibrous septa
+21,38,0,NOS-HCC
+21,39,0,NOS-HCC
+21,40,0,NOS-HCC
+21,41,0,NOS-HCC
+21,42,0,NOS-HCC
+21,43,0,NOS-HCC
+21,44,0,NOS-HCC
+21,45,0,NOS-HCC
+21,46,4,unlabelled (grey)
+21,47,0,NOS-HCC
+21,48,0,NOS-HCC
+21,49,0,NOS-HCC
+22,0,2,SH-HCC
+22,1,2,SH-HCC
+22,2,2,SH-HCC
+22,3,2,SH-HCC
+22,4,2,SH-HCC
+22,5,2,SH-HCC
+22,6,2,SH-HCC
+22,7,1,Intratumoral fibrous septa
+22,8,1,Intratumoral fibrous septa
+22,9,1,Intratumoral fibrous septa
+22,10,1,Intratumoral fibrous septa
+22,11,1,Intratumoral fibrous septa
+22,12,1,Intratumoral fibrous septa
+22,13,1,Intratumoral fibrous septa
+22,14,1,Intratumoral fibrous septa
+22,15,1,Intratumoral fibrous septa
+22,16,1,Intratumoral fibrous septa
+22,17,1,Intratumoral fibrous septa
+22,18,1,Intratumoral fibrous septa
+22,19,0,NOS-HCC
+22,20,0,NOS-HCC
+22,21,0,NOS-HCC
+22,22,0,NOS-HCC
+22,23,0,NOS-HCC
+22,24,0,NOS-HCC
+22,25,0,NOS-HCC
+22,26,0,NOS-HCC
+22,27,0,NOS-HCC
+22,28,0,NOS-HCC
+22,29,1,Intratumoral fibrous septa
+22,30,1,Intratumoral fibrous septa
+22,31,1,Intratumoral fibrous septa
+22,32,1,Intratumoral fibrous septa
+22,33,1,Intratumoral fibrous septa
+22,34,1,Intratumoral fibrous septa
+22,35,1,Intratumoral fibrous septa
+22,36,1,Intratumoral fibrous septa
+22,37,1,Intratumoral fibrous septa
+22,38,0,NOS-HCC
+22,39,0,NOS-HCC
+22,40,0,NOS-HCC
+22,41,0,NOS-HCC
+22,42,0,NOS-HCC
+22,43,0,NOS-HCC
+22,44,0,NOS-HCC
+22,45,0,NOS-HCC
+22,46,0,NOS-HCC
+22,47,0,NOS-HCC
+22,48,0,NOS-HCC
+22,49,0,NOS-HCC
+23,0,2,SH-HCC
+23,1,2,SH-HCC
+23,2,2,SH-HCC
+23,3,2,SH-HCC
+23,4,2,SH-HCC
+23,5,2,SH-HCC
+23,6,2,SH-HCC
+23,7,1,Intratumoral fibrous septa
+23,8,1,Intratumoral fibrous septa
+23,9,1,Intratumoral fibrous septa
+23,10,1,Intratumoral fibrous septa
+23,11,1,Intratumoral fibrous septa
+23,12,1,Intratumoral fibrous septa
+23,13,1,Intratumoral fibrous septa
+23,14,1,Intratumoral fibrous septa
+23,15,1,Intratumoral fibrous septa
+23,16,1,Intratumoral fibrous septa
+23,17,1,Intratumoral fibrous septa
+23,18,1,Intratumoral fibrous septa
+23,19,1,Intratumoral fibrous septa
+23,20,0,NOS-HCC
+23,21,0,NOS-HCC
+23,22,0,NOS-HCC
+23,23,0,NOS-HCC
+23,24,0,NOS-HCC
+23,25,0,NOS-HCC
+23,26,0,NOS-HCC
+23,27,0,NOS-HCC
+23,28,0,NOS-HCC
+23,29,1,Intratumoral fibrous septa
+23,30,1,Intratumoral fibrous septa
+23,31,1,Intratumoral fibrous septa
+23,32,1,Intratumoral fibrous septa
+23,33,1,Intratumoral fibrous septa
+23,34,1,Intratumoral fibrous septa
+23,35,1,Intratumoral fibrous septa
+23,36,1,Intratumoral fibrous septa
+23,37,1,Intratumoral fibrous septa
+23,38,1,Intratumoral fibrous septa
+23,39,0,NOS-HCC
+23,40,0,NOS-HCC
+23,41,0,NOS-HCC
+23,42,0,NOS-HCC
+23,43,0,NOS-HCC
+23,44,0,NOS-HCC
+23,45,0,NOS-HCC
+23,46,0,NOS-HCC
+23,47,0,NOS-HCC
+23,48,0,NOS-HCC
+23,49,0,NOS-HCC
+24,0,2,SH-HCC
+24,1,2,SH-HCC
+24,2,2,SH-HCC
+24,3,2,SH-HCC
+24,4,2,SH-HCC
+24,5,2,SH-HCC
+24,6,2,SH-HCC
+24,7,1,Intratumoral fibrous septa
+24,8,1,Intratumoral fibrous septa
+24,9,0,NOS-HCC
+24,10,0,NOS-HCC
+24,11,0,NOS-HCC
+24,12,0,NOS-HCC
+24,13,1,Intratumoral fibrous septa
+24,14,0,NOS-HCC
+24,15,0,NOS-HCC
+24,16,0,NOS-HCC
+24,17,1,Intratumoral fibrous septa
+24,18,1,Intratumoral fibrous septa
+24,19,1,Intratumoral fibrous septa
+24,20,1,Intratumoral fibrous septa
+24,21,1,Intratumoral fibrous septa
+24,22,2,SH-HCC
+24,23,0,NOS-HCC
+24,24,0,NOS-HCC
+24,25,0,NOS-HCC
+24,26,0,NOS-HCC
+24,27,0,NOS-HCC
+24,28,0,NOS-HCC
+24,29,0,NOS-HCC
+24,30,0,NOS-HCC
+24,31,1,Intratumoral fibrous septa
+24,32,1,Intratumoral fibrous septa
+24,33,1,Intratumoral fibrous septa
+24,34,1,Intratumoral fibrous septa
+24,35,2,SH-HCC
+24,36,1,Intratumoral fibrous septa
+24,37,1,Intratumoral fibrous septa
+24,38,1,Intratumoral fibrous septa
+24,39,2,SH-HCC
+24,40,2,SH-HCC
+24,41,1,Intratumoral fibrous septa
+24,42,0,NOS-HCC
+24,43,0,NOS-HCC
+24,44,0,NOS-HCC
+24,45,0,NOS-HCC
+24,46,0,NOS-HCC
+24,47,0,NOS-HCC
+24,48,0,NOS-HCC
+24,49,0,NOS-HCC
+25,0,2,SH-HCC
+25,1,2,SH-HCC
+25,2,2,SH-HCC
+25,3,2,SH-HCC
+25,4,2,SH-HCC
+25,5,1,Intratumoral fibrous septa
+25,6,1,Intratumoral fibrous septa
+25,7,1,Intratumoral fibrous septa
+25,8,1,Intratumoral fibrous septa
+25,9,0,NOS-HCC
+25,10,0,NOS-HCC
+25,11,0,NOS-HCC
+25,12,0,NOS-HCC
+25,13,0,NOS-HCC
+25,14,0,NOS-HCC
+25,15,0,NOS-HCC
+25,16,0,NOS-HCC
+25,17,0,NOS-HCC
+25,18,1,Intratumoral fibrous septa
+25,19,1,Intratumoral fibrous septa
+25,20,1,Intratumoral fibrous septa
+25,21,2,SH-HCC
+25,22,2,SH-HCC
+25,23,2,SH-HCC
+25,24,2,SH-HCC
+25,25,2,SH-HCC
+25,26,2,SH-HCC
+25,27,1,Intratumoral fibrous septa
+25,28,0,NOS-HCC
+25,29,0,NOS-HCC
+25,30,0,NOS-HCC
+25,31,0,NOS-HCC
+25,32,4,unlabelled (grey)
+25,33,1,Intratumoral fibrous septa
+25,34,1,Intratumoral fibrous septa
+25,35,2,SH-HCC
+25,36,2,SH-HCC
+25,37,2,SH-HCC
+25,38,2,SH-HCC
+25,39,2,SH-HCC
+25,40,2,SH-HCC
+25,41,2,SH-HCC
+25,42,2,SH-HCC
+25,43,0,NOS-HCC
+25,44,0,NOS-HCC
+25,45,0,NOS-HCC
+25,46,0,NOS-HCC
+25,47,0,NOS-HCC
+25,48,0,NOS-HCC
+25,49,0,NOS-HCC
+26,0,2,SH-HCC
+26,1,1,Intratumoral fibrous septa
+26,2,1,Intratumoral fibrous septa
+26,3,1,Intratumoral fibrous septa
+26,4,1,Intratumoral fibrous septa
+26,5,1,Intratumoral fibrous septa
+26,6,1,Intratumoral fibrous septa
+26,7,1,Intratumoral fibrous septa
+26,8,1,Intratumoral fibrous septa
+26,9,0,NOS-HCC
+26,10,0,NOS-HCC
+26,11,0,NOS-HCC
+26,12,0,NOS-HCC
+26,13,0,NOS-HCC
+26,14,0,NOS-HCC
+26,15,0,NOS-HCC
+26,16,0,NOS-HCC
+26,17,0,NOS-HCC
+26,18,1,Intratumoral fibrous septa
+26,19,1,Intratumoral fibrous septa
+26,20,1,Intratumoral fibrous septa
+26,21,0,NOS-HCC
+26,22,1,Intratumoral fibrous septa
+26,23,2,SH-HCC
+26,24,2,SH-HCC
+26,25,2,SH-HCC
+26,26,2,SH-HCC
+26,27,2,SH-HCC
+26,28,1,Intratumoral fibrous septa
+26,29,0,NOS-HCC
+26,30,0,NOS-HCC
+26,31,1,Intratumoral fibrous septa
+26,32,0,NOS-HCC
+26,33,1,Intratumoral fibrous septa
+26,34,1,Intratumoral fibrous septa
+26,35,1,Intratumoral fibrous septa
+26,36,2,SH-HCC
+26,37,2,SH-HCC
+26,38,2,SH-HCC
+26,39,2,SH-HCC
+26,40,2,SH-HCC
+26,41,2,SH-HCC
+26,42,2,SH-HCC
+26,43,2,SH-HCC
+26,44,2,SH-HCC
+26,45,0,NOS-HCC
+26,46,0,NOS-HCC
+26,47,0,NOS-HCC
+26,48,0,NOS-HCC
+26,49,0,NOS-HCC
+27,0,2,SH-HCC
+27,1,2,SH-HCC
+27,2,1,Intratumoral fibrous septa
+27,3,1,Intratumoral fibrous septa
+27,4,1,Intratumoral fibrous septa
+27,5,1,Intratumoral fibrous septa
+27,6,2,SH-HCC
+27,7,2,SH-HCC
+27,8,2,SH-HCC
+27,9,2,SH-HCC
+27,10,2,SH-HCC
+27,11,0,NOS-HCC
+27,12,0,NOS-HCC
+27,13,0,NOS-HCC
+27,14,0,NOS-HCC
+27,15,0,NOS-HCC
+27,16,0,NOS-HCC
+27,17,0,NOS-HCC
+27,18,0,NOS-HCC
+27,19,0,NOS-HCC
+27,20,0,NOS-HCC
+27,21,1,Intratumoral fibrous septa
+27,22,1,Intratumoral fibrous septa
+27,23,1,Intratumoral fibrous septa
+27,24,1,Intratumoral fibrous septa
+27,25,1,Intratumoral fibrous septa
+27,26,1,Intratumoral fibrous septa
+27,27,2,SH-HCC
+27,28,1,Intratumoral fibrous septa
+27,29,0,NOS-HCC
+27,30,0,NOS-HCC
+27,31,0,NOS-HCC
+27,32,0,NOS-HCC
+27,33,0,NOS-HCC
+27,34,1,Intratumoral fibrous septa
+27,35,1,Intratumoral fibrous septa
+27,36,2,SH-HCC
+27,37,2,SH-HCC
+27,38,2,SH-HCC
+27,39,2,SH-HCC
+27,40,2,SH-HCC
+27,41,2,SH-HCC
+27,42,2,SH-HCC
+27,43,2,SH-HCC
+27,44,2,SH-HCC
+27,45,2,SH-HCC
+27,46,0,NOS-HCC
+27,47,0,NOS-HCC
+27,48,0,NOS-HCC
+27,49,0,NOS-HCC
+28,0,2,SH-HCC
+28,1,1,Intratumoral fibrous septa
+28,2,1,Intratumoral fibrous septa
+28,3,1,Intratumoral fibrous septa
+28,4,2,SH-HCC
+28,5,2,SH-HCC
+28,6,2,SH-HCC
+28,7,2,SH-HCC
+28,8,2,SH-HCC
+28,9,2,SH-HCC
+28,10,2,SH-HCC
+28,11,1,Intratumoral fibrous septa
+28,12,0,NOS-HCC
+28,13,0,NOS-HCC
+28,14,0,NOS-HCC
+28,15,0,NOS-HCC
+28,16,0,NOS-HCC
+28,17,0,NOS-HCC
+28,18,0,NOS-HCC
+28,19,0,NOS-HCC
+28,20,0,NOS-HCC
+28,21,1,Intratumoral fibrous septa
+28,22,1,Intratumoral fibrous septa
+28,23,1,Intratumoral fibrous septa
+28,24,1,Intratumoral fibrous septa
+28,25,1,Intratumoral fibrous septa
+28,26,1,Intratumoral fibrous septa
+28,27,1,Intratumoral fibrous septa
+28,28,1,Intratumoral fibrous septa
+28,29,1,Intratumoral fibrous septa
+28,30,1,Intratumoral fibrous septa
+28,31,1,Intratumoral fibrous septa
+28,32,1,Intratumoral fibrous septa
+28,33,0,NOS-HCC
+28,34,1,Intratumoral fibrous septa
+28,35,1,Intratumoral fibrous septa
+28,36,1,Intratumoral fibrous septa
+28,37,2,SH-HCC
+28,38,2,SH-HCC
+28,39,2,SH-HCC
+28,40,2,SH-HCC
+28,41,2,SH-HCC
+28,42,2,SH-HCC
+28,43,2,SH-HCC
+28,44,1,Intratumoral fibrous septa
+28,45,2,SH-HCC
+28,46,1,Intratumoral fibrous septa
+28,47,2,SH-HCC
+28,48,0,NOS-HCC
+28,49,0,NOS-HCC
+29,0,2,SH-HCC
+29,1,1,Intratumoral fibrous septa
+29,2,1,Intratumoral fibrous septa
+29,3,2,SH-HCC
+29,4,2,SH-HCC
+29,5,2,SH-HCC
+29,6,2,SH-HCC
+29,7,2,SH-HCC
+29,8,2,SH-HCC
+29,9,2,SH-HCC
+29,10,2,SH-HCC
+29,11,1,Intratumoral fibrous septa
+29,12,0,NOS-HCC
+29,13,0,NOS-HCC
+29,14,0,NOS-HCC
+29,15,4,unlabelled (grey)
+29,16,0,NOS-HCC
+29,17,0,NOS-HCC
+29,18,0,NOS-HCC
+29,19,0,NOS-HCC
+29,20,4,unlabelled (grey)
+29,21,0,NOS-HCC
+29,22,0,NOS-HCC
+29,23,0,NOS-HCC
+29,24,1,Intratumoral fibrous septa
+29,25,1,Intratumoral fibrous septa
+29,26,1,Intratumoral fibrous septa
+29,27,1,Intratumoral fibrous septa
+29,28,1,Intratumoral fibrous septa
+29,29,4,unlabelled (grey)
+29,30,4,unlabelled (grey)
+29,31,1,Intratumoral fibrous septa
+29,32,4,unlabelled (grey)
+29,33,1,Intratumoral fibrous septa
+29,34,1,Intratumoral fibrous septa
+29,35,1,Intratumoral fibrous septa
+29,36,4,unlabelled (grey)
+29,37,4,unlabelled (grey)
+29,38,2,SH-HCC
+29,39,2,SH-HCC
+29,40,2,SH-HCC
+29,41,2,SH-HCC
+29,42,2,SH-HCC
+29,43,2,SH-HCC
+29,44,1,Intratumoral fibrous septa
+29,45,2,SH-HCC
+29,46,2,SH-HCC
+29,47,2,SH-HCC
+29,48,0,NOS-HCC
+29,49,0,NOS-HCC
+30,0,2,SH-HCC
+30,1,2,SH-HCC
+30,2,2,SH-HCC
+30,3,2,SH-HCC
+30,4,2,SH-HCC
+30,5,2,SH-HCC
+30,6,2,SH-HCC
+30,7,2,SH-HCC
+30,8,2,SH-HCC
+30,9,2,SH-HCC
+30,10,2,SH-HCC
+30,11,2,SH-HCC
+30,12,0,NOS-HCC
+30,13,0,NOS-HCC
+30,14,0,NOS-HCC
+30,15,0,NOS-HCC
+30,16,0,NOS-HCC
+30,17,0,NOS-HCC
+30,18,0,NOS-HCC
+30,19,0,NOS-HCC
+30,20,0,NOS-HCC
+30,21,0,NOS-HCC
+30,22,0,NOS-HCC
+30,23,0,NOS-HCC
+30,24,0,NOS-HCC
+30,25,0,NOS-HCC
+30,26,0,NOS-HCC
+30,27,1,Intratumoral fibrous septa
+30,28,1,Intratumoral fibrous septa
+30,29,1,Intratumoral fibrous septa
+30,30,1,Intratumoral fibrous septa
+30,31,1,Intratumoral fibrous septa
+30,32,1,Intratumoral fibrous septa
+30,33,1,Intratumoral fibrous septa
+30,34,1,Intratumoral fibrous septa
+30,35,1,Intratumoral fibrous septa
+30,36,1,Intratumoral fibrous septa
+30,37,2,SH-HCC
+30,38,2,SH-HCC
+30,39,2,SH-HCC
+30,40,2,SH-HCC
+30,41,2,SH-HCC
+30,42,2,SH-HCC
+30,43,2,SH-HCC
+30,44,0,NOS-HCC
+30,45,2,SH-HCC
+30,46,2,SH-HCC
+30,47,0,NOS-HCC
+30,48,0,NOS-HCC
+30,49,0,NOS-HCC
+31,0,2,SH-HCC
+31,1,1,Intratumoral fibrous septa
+31,2,2,SH-HCC
+31,3,2,SH-HCC
+31,4,2,SH-HCC
+31,5,2,SH-HCC
+31,6,2,SH-HCC
+31,7,2,SH-HCC
+31,8,2,SH-HCC
+31,9,2,SH-HCC
+31,10,2,SH-HCC
+31,11,1,Intratumoral fibrous septa
+31,12,0,NOS-HCC
+31,13,0,NOS-HCC
+31,14,0,NOS-HCC
+31,15,0,NOS-HCC
+31,16,0,NOS-HCC
+31,17,0,NOS-HCC
+31,18,0,NOS-HCC
+31,19,0,NOS-HCC
+31,20,0,NOS-HCC
+31,21,0,NOS-HCC
+31,22,0,NOS-HCC
+31,23,0,NOS-HCC
+31,24,0,NOS-HCC
+31,25,0,NOS-HCC
+31,26,0,NOS-HCC
+31,27,1,Intratumoral fibrous septa
+31,28,1,Intratumoral fibrous septa
+31,29,1,Intratumoral fibrous septa
+31,30,1,Intratumoral fibrous septa
+31,31,1,Intratumoral fibrous septa
+31,32,1,Intratumoral fibrous septa
+31,33,1,Intratumoral fibrous septa
+31,34,1,Intratumoral fibrous septa
+31,35,1,Intratumoral fibrous septa
+31,36,1,Intratumoral fibrous septa
+31,37,1,Intratumoral fibrous septa
+31,38,2,SH-HCC
+31,39,2,SH-HCC
+31,40,2,SH-HCC
+31,41,2,SH-HCC
+31,42,2,SH-HCC
+31,43,1,Intratumoral fibrous septa
+31,44,0,NOS-HCC
+31,45,0,NOS-HCC
+31,46,0,NOS-HCC
+31,47,0,NOS-HCC
+31,48,2,SH-HCC
+31,49,2,SH-HCC
+32,0,2,SH-HCC
+32,1,2,SH-HCC
+32,2,2,SH-HCC
+32,3,2,SH-HCC
+32,4,2,SH-HCC
+32,5,2,SH-HCC
+32,6,2,SH-HCC
+32,7,2,SH-HCC
+32,8,2,SH-HCC
+32,9,2,SH-HCC
+32,10,2,SH-HCC
+32,11,2,SH-HCC
+32,12,0,NOS-HCC
+32,13,0,NOS-HCC
+32,14,0,NOS-HCC
+32,15,0,NOS-HCC
+32,16,0,NOS-HCC
+32,17,0,NOS-HCC
+32,18,0,NOS-HCC
+32,19,0,NOS-HCC
+32,20,0,NOS-HCC
+32,21,0,NOS-HCC
+32,22,0,NOS-HCC
+32,23,0,NOS-HCC
+32,24,0,NOS-HCC
+32,25,0,NOS-HCC
+32,26,0,NOS-HCC
+32,27,0,NOS-HCC
+32,28,0,NOS-HCC
+32,29,0,NOS-HCC
+32,30,0,NOS-HCC
+32,31,2,SH-HCC
+32,32,1,Intratumoral fibrous septa
+32,33,2,SH-HCC
+32,34,2,SH-HCC
+32,35,1,Intratumoral fibrous septa
+32,36,1,Intratumoral fibrous septa
+32,37,1,Intratumoral fibrous septa
+32,38,2,SH-HCC
+32,39,2,SH-HCC
+32,40,2,SH-HCC
+32,41,1,Intratumoral fibrous septa
+32,42,0,NOS-HCC
+32,43,0,NOS-HCC
+32,44,0,NOS-HCC
+32,45,0,NOS-HCC
+32,46,0,NOS-HCC
+32,47,0,NOS-HCC
+32,48,2,SH-HCC
+32,49,2,SH-HCC
+33,0,2,SH-HCC
+33,1,1,Intratumoral fibrous septa
+33,2,2,SH-HCC
+33,3,2,SH-HCC
+33,4,2,SH-HCC
+33,5,2,SH-HCC
+33,6,2,SH-HCC
+33,7,2,SH-HCC
+33,8,2,SH-HCC
+33,9,1,Intratumoral fibrous septa
+33,10,0,NOS-HCC
+33,11,0,NOS-HCC
+33,12,0,NOS-HCC
+33,13,0,NOS-HCC
+33,14,0,NOS-HCC
+33,15,0,NOS-HCC
+33,16,0,NOS-HCC
+33,17,0,NOS-HCC
+33,18,0,NOS-HCC
+33,19,0,NOS-HCC
+33,20,0,NOS-HCC
+33,21,0,NOS-HCC
+33,22,0,NOS-HCC
+33,23,0,NOS-HCC
+33,24,0,NOS-HCC
+33,25,0,NOS-HCC
+33,26,0,NOS-HCC
+33,27,0,NOS-HCC
+33,28,0,NOS-HCC
+33,29,0,NOS-HCC
+33,30,0,NOS-HCC
+33,31,0,NOS-HCC
+33,32,1,Intratumoral fibrous septa
+33,33,1,Intratumoral fibrous septa
+33,34,2,SH-HCC
+33,35,1,Intratumoral fibrous septa
+33,36,1,Intratumoral fibrous septa
+33,37,1,Intratumoral fibrous septa
+33,38,1,Intratumoral fibrous septa
+33,39,1,Intratumoral fibrous septa
+33,40,2,SH-HCC
+33,41,1,Intratumoral fibrous septa
+33,42,0,NOS-HCC
+33,43,0,NOS-HCC
+33,44,1,Intratumoral fibrous septa
+33,45,0,NOS-HCC
+33,46,0,NOS-HCC
+33,47,1,Intratumoral fibrous septa
+33,48,0,NOS-HCC
+33,49,0,NOS-HCC
+34,0,2,SH-HCC
+34,1,2,SH-HCC
+34,2,2,SH-HCC
+34,3,2,SH-HCC
+34,4,2,SH-HCC
+34,5,2,SH-HCC
+34,6,2,SH-HCC
+34,7,2,SH-HCC
+34,8,2,SH-HCC
+34,9,2,SH-HCC
+34,10,2,SH-HCC
+34,11,1,Intratumoral fibrous septa
+34,12,0,NOS-HCC
+34,13,0,NOS-HCC
+34,14,0,NOS-HCC
+34,15,1,Intratumoral fibrous septa
+34,16,0,NOS-HCC
+34,17,0,NOS-HCC
+34,18,0,NOS-HCC
+34,19,0,NOS-HCC
+34,20,4,unlabelled (grey)
+34,21,0,NOS-HCC
+34,22,0,NOS-HCC
+34,23,0,NOS-HCC
+34,24,1,Intratumoral fibrous septa
+34,25,0,NOS-HCC
+34,26,0,NOS-HCC
+34,27,0,NOS-HCC
+34,28,0,NOS-HCC
+34,29,0,NOS-HCC
+34,30,0,NOS-HCC
+34,31,0,NOS-HCC
+34,32,0,NOS-HCC
+34,33,0,NOS-HCC
+34,34,1,Intratumoral fibrous septa
+34,35,1,Intratumoral fibrous septa
+34,36,1,Intratumoral fibrous septa
+34,37,1,Intratumoral fibrous septa
+34,38,1,Intratumoral fibrous septa
+34,39,1,Intratumoral fibrous septa
+34,40,0,NOS-HCC
+34,41,0,NOS-HCC
+34,42,0,NOS-HCC
+34,43,0,NOS-HCC
+34,44,0,NOS-HCC
+34,45,0,NOS-HCC
+34,46,0,NOS-HCC
+34,47,0,NOS-HCC
+34,48,0,NOS-HCC
+34,49,0,NOS-HCC
+35,0,2,SH-HCC
+35,1,2,SH-HCC
+35,2,2,SH-HCC
+35,3,2,SH-HCC
+35,4,2,SH-HCC
+35,5,2,SH-HCC
+35,6,2,SH-HCC
+35,7,2,SH-HCC
+35,8,2,SH-HCC
+35,9,1,Intratumoral fibrous septa
+35,10,1,Intratumoral fibrous septa
+35,11,1,Intratumoral fibrous septa
+35,12,0,NOS-HCC
+35,13,0,NOS-HCC
+35,14,0,NOS-HCC
+35,15,0,NOS-HCC
+35,16,0,NOS-HCC
+35,17,0,NOS-HCC
+35,18,0,NOS-HCC
+35,19,0,NOS-HCC
+35,20,0,NOS-HCC
+35,21,0,NOS-HCC
+35,22,0,NOS-HCC
+35,23,0,NOS-HCC
+35,24,0,NOS-HCC
+35,25,0,NOS-HCC
+35,26,0,NOS-HCC
+35,27,0,NOS-HCC
+35,28,0,NOS-HCC
+35,29,0,NOS-HCC
+35,30,0,NOS-HCC
+35,31,0,NOS-HCC
+35,32,0,NOS-HCC
+35,33,0,NOS-HCC
+35,34,1,Intratumoral fibrous septa
+35,35,1,Intratumoral fibrous septa
+35,36,4,unlabelled (grey)
+35,37,4,unlabelled (grey)
+35,38,1,Intratumoral fibrous septa
+35,39,0,NOS-HCC
+35,40,0,NOS-HCC
+35,41,0,NOS-HCC
+35,42,0,NOS-HCC
+35,43,0,NOS-HCC
+35,44,0,NOS-HCC
+35,45,0,NOS-HCC
+35,46,4,unlabelled (grey)
+35,47,0,NOS-HCC
+35,48,1,Intratumoral fibrous septa
+35,49,0,NOS-HCC
+36,0,2,SH-HCC
+36,1,2,SH-HCC
+36,2,2,SH-HCC
+36,3,2,SH-HCC
+36,4,2,SH-HCC
+36,5,2,SH-HCC
+36,6,2,SH-HCC
+36,7,2,SH-HCC
+36,8,2,SH-HCC
+36,9,1,Intratumoral fibrous septa
+36,10,1,Intratumoral fibrous septa
+36,11,0,NOS-HCC
+36,12,0,NOS-HCC
+36,13,1,Intratumoral fibrous septa
+36,15,1,Intratumoral fibrous septa
+36,16,0,NOS-HCC
+36,17,0,NOS-HCC
+36,18,3,Steatotic HCC
+36,19,3,Steatotic HCC
+36,20,0,NOS-HCC
+36,21,0,NOS-HCC
+36,22,0,NOS-HCC
+36,23,0,NOS-HCC
+36,24,3,Steatotic HCC
+36,25,3,Steatotic HCC
+36,26,3,Steatotic HCC
+36,27,3,Steatotic HCC
+36,28,0,NOS-HCC
+36,29,0,NOS-HCC
+36,30,0,NOS-HCC
+36,31,0,NOS-HCC
+36,32,0,NOS-HCC
+36,33,0,NOS-HCC
+36,34,0,NOS-HCC
+36,35,1,Intratumoral fibrous septa
+36,36,1,Intratumoral fibrous septa
+36,37,1,Intratumoral fibrous septa
+36,38,1,Intratumoral fibrous septa
+36,39,1,Intratumoral fibrous septa
+36,40,0,NOS-HCC
+36,41,0,NOS-HCC
+36,42,0,NOS-HCC
+36,43,0,NOS-HCC
+36,44,0,NOS-HCC
+36,45,0,NOS-HCC
+36,46,0,NOS-HCC
+36,47,0,NOS-HCC
+36,48,0,NOS-HCC
+36,49,0,NOS-HCC
+37,0,2,SH-HCC
+37,1,2,SH-HCC
+37,2,2,SH-HCC
+37,3,2,SH-HCC
+37,4,2,SH-HCC
+37,5,2,SH-HCC
+37,6,2,SH-HCC
+37,7,2,SH-HCC
+37,8,1,Intratumoral fibrous septa
+37,9,1,Intratumoral fibrous septa
+37,10,0,NOS-HCC
+37,11,0,NOS-HCC
+37,12,0,NOS-HCC
+37,13,1,Intratumoral fibrous septa
+37,14,0,NOS-HCC
+37,15,3,Steatotic HCC
+37,16,0,NOS-HCC
+37,17,0,NOS-HCC
+37,18,0,NOS-HCC
+37,19,0,NOS-HCC
+37,20,0,NOS-HCC
+37,21,3,Steatotic HCC
+37,22,0,NOS-HCC
+37,23,0,NOS-HCC
+37,24,3,Steatotic HCC
+37,25,3,Steatotic HCC
+37,26,3,Steatotic HCC
+37,27,3,Steatotic HCC
+37,28,0,NOS-HCC
+37,29,0,NOS-HCC
+37,30,0,NOS-HCC
+37,31,0,NOS-HCC
+37,32,0,NOS-HCC
+37,33,0,NOS-HCC
+37,34,0,NOS-HCC
+37,35,0,NOS-HCC
+37,36,1,Intratumoral fibrous septa
+37,37,1,Intratumoral fibrous septa
+37,38,1,Intratumoral fibrous septa
+37,39,1,Intratumoral fibrous septa
+37,40,0,NOS-HCC
+37,41,0,NOS-HCC
+37,42,0,NOS-HCC
+37,43,0,NOS-HCC
+37,44,0,NOS-HCC
+37,45,0,NOS-HCC
+37,46,0,NOS-HCC
+37,47,0,NOS-HCC
+37,48,0,NOS-HCC
+37,49,0,NOS-HCC
+38,0,2,SH-HCC
+38,1,2,SH-HCC
+38,2,2,SH-HCC
+38,3,2,SH-HCC
+38,4,2,SH-HCC
+38,5,2,SH-HCC
+38,6,2,SH-HCC
+38,7,0,NOS-HCC
+38,8,0,NOS-HCC
+38,9,0,NOS-HCC
+38,10,0,NOS-HCC
+38,11,0,NOS-HCC
+38,12,0,NOS-HCC
+38,13,1,Intratumoral fibrous septa
+38,14,3,Steatotic HCC
+38,15,3,Steatotic HCC
+38,16,1,Intratumoral fibrous septa
+38,17,1,Intratumoral fibrous septa
+38,18,0,NOS-HCC
+38,19,3,Steatotic HCC
+38,20,4,unlabelled (grey)
+38,21,0,NOS-HCC
+38,22,0,NOS-HCC
+38,23,3,Steatotic HCC
+38,24,3,Steatotic HCC
+38,25,3,Steatotic HCC
+38,26,3,Steatotic HCC
+38,27,3,Steatotic HCC
+38,28,3,Steatotic HCC
+38,29,3,Steatotic HCC
+38,30,3,Steatotic HCC
+38,31,0,NOS-HCC
+38,32,0,NOS-HCC
+38,33,0,NOS-HCC
+38,34,0,NOS-HCC
+38,35,0,NOS-HCC
+38,36,0,NOS-HCC
+38,37,0,NOS-HCC
+38,38,1,Intratumoral fibrous septa
+38,39,1,Intratumoral fibrous septa
+38,40,0,NOS-HCC
+38,41,0,NOS-HCC
+38,42,0,NOS-HCC
+38,43,0,NOS-HCC
+38,44,0,NOS-HCC
+38,45,0,NOS-HCC
+38,46,0,NOS-HCC
+38,47,0,NOS-HCC
+38,48,0,NOS-HCC
+38,49,0,NOS-HCC
+39,0,2,SH-HCC
+39,1,2,SH-HCC
+39,2,2,SH-HCC
+39,3,2,SH-HCC
+39,4,2,SH-HCC
+39,5,2,SH-HCC
+39,6,2,SH-HCC
+39,7,1,Intratumoral fibrous septa
+39,8,0,NOS-HCC
+39,9,0,NOS-HCC
+39,10,0,NOS-HCC
+39,11,1,Intratumoral fibrous septa
+39,12,0,NOS-HCC
+39,13,0,NOS-HCC
+39,14,3,Steatotic HCC
+39,15,1,Intratumoral fibrous septa
+39,16,1,Intratumoral fibrous septa
+39,17,1,Intratumoral fibrous septa
+39,18,0,NOS-HCC
+39,19,0,NOS-HCC
+39,20,0,NOS-HCC
+39,21,0,NOS-HCC
+39,22,0,NOS-HCC
+39,23,3,Steatotic HCC
+39,24,3,Steatotic HCC
+39,25,3,Steatotic HCC
+39,26,3,Steatotic HCC
+39,27,3,Steatotic HCC
+39,28,3,Steatotic HCC
+39,29,3,Steatotic HCC
+39,30,3,Steatotic HCC
+39,31,0,NOS-HCC
+39,32,0,NOS-HCC
+39,33,0,NOS-HCC
+39,34,0,NOS-HCC
+39,35,0,NOS-HCC
+39,36,0,NOS-HCC
+39,37,0,NOS-HCC
+39,38,1,Intratumoral fibrous septa
+39,39,1,Intratumoral fibrous septa
+39,40,0,NOS-HCC
+39,41,0,NOS-HCC
+39,42,0,NOS-HCC
+39,43,0,NOS-HCC
+39,44,0,NOS-HCC
+39,45,0,NOS-HCC
+39,46,0,NOS-HCC
+39,47,0,NOS-HCC
+39,48,0,NOS-HCC
+39,49,0,NOS-HCC
+40,0,2,SH-HCC
+40,1,2,SH-HCC
+40,2,2,SH-HCC
+40,3,2,SH-HCC
+40,4,2,SH-HCC
+40,5,2,SH-HCC
+40,6,2,SH-HCC
+40,7,0,NOS-HCC
+40,8,0,NOS-HCC
+40,9,0,NOS-HCC
+40,10,0,NOS-HCC
+40,11,0,NOS-HCC
+40,12,0,NOS-HCC
+40,13,0,NOS-HCC
+40,14,3,Steatotic HCC
+40,15,3,Steatotic HCC
+40,16,3,Steatotic HCC
+40,17,0,NOS-HCC
+40,18,0,NOS-HCC
+40,19,0,NOS-HCC
+40,20,0,NOS-HCC
+40,21,1,Intratumoral fibrous septa
+40,22,0,NOS-HCC
+40,23,3,Steatotic HCC
+40,24,3,Steatotic HCC
+40,25,3,Steatotic HCC
+40,26,3,Steatotic HCC
+40,27,3,Steatotic HCC
+40,28,3,Steatotic HCC
+40,29,3,Steatotic HCC
+40,30,3,Steatotic HCC
+40,31,3,Steatotic HCC
+40,32,0,NOS-HCC
+40,33,0,NOS-HCC
+40,34,0,NOS-HCC
+40,35,0,NOS-HCC
+40,36,0,NOS-HCC
+40,37,0,NOS-HCC
+40,38,0,NOS-HCC
+40,39,0,NOS-HCC
+40,40,0,NOS-HCC
+40,41,0,NOS-HCC
+40,42,0,NOS-HCC
+40,43,0,NOS-HCC
+40,44,0,NOS-HCC
+40,45,0,NOS-HCC
+40,46,0,NOS-HCC
+40,47,0,NOS-HCC
+40,48,0,NOS-HCC
+40,49,0,NOS-HCC
+41,0,2,SH-HCC
+41,1,2,SH-HCC
+41,2,2,SH-HCC
+41,3,2,SH-HCC
+41,4,2,SH-HCC
+41,5,2,SH-HCC
+41,6,2,SH-HCC
+41,7,0,NOS-HCC
+41,8,0,NOS-HCC
+41,9,0,NOS-HCC
+41,10,0,NOS-HCC
+41,11,0,NOS-HCC
+41,12,1,Intratumoral fibrous septa
+41,13,3,Steatotic HCC
+41,14,3,Steatotic HCC
+41,15,3,Steatotic HCC
+41,16,3,Steatotic HCC
+41,17,0,NOS-HCC
+41,18,3,Steatotic HCC
+41,19,0,NOS-HCC
+41,20,3,Steatotic HCC
+41,21,0,NOS-HCC
+41,22,0,NOS-HCC
+41,23,3,Steatotic HCC
+41,24,3,Steatotic HCC
+41,25,3,Steatotic HCC
+41,26,3,Steatotic HCC
+41,27,3,Steatotic HCC
+41,28,3,Steatotic HCC
+41,29,3,Steatotic HCC
+41,30,3,Steatotic HCC
+41,31,3,Steatotic HCC
+41,32,3,Steatotic HCC
+41,33,3,Steatotic HCC
+41,34,3,Steatotic HCC
+41,35,0,NOS-HCC
+41,36,4,unlabelled (grey)
+41,37,4,unlabelled (grey)
+41,38,0,NOS-HCC
+41,39,0,NOS-HCC
+41,40,0,NOS-HCC
+41,41,0,NOS-HCC
+41,42,0,NOS-HCC
+41,43,0,NOS-HCC
+41,44,0,NOS-HCC
+41,45,0,NOS-HCC
+41,46,0,NOS-HCC
+41,47,0,NOS-HCC
+41,48,0,NOS-HCC
+41,49,0,NOS-HCC
+42,0,2,SH-HCC
+42,1,2,SH-HCC
+42,2,2,SH-HCC
+42,3,2,SH-HCC
+42,4,2,SH-HCC
+42,5,2,SH-HCC
+42,6,0,NOS-HCC
+42,7,0,NOS-HCC
+42,8,0,NOS-HCC
+42,9,0,NOS-HCC
+42,10,0,NOS-HCC
+42,11,0,NOS-HCC
+42,12,0,NOS-HCC
+42,13,0,NOS-HCC
+42,14,3,Steatotic HCC
+42,15,3,Steatotic HCC
+42,16,0,NOS-HCC
+42,17,0,NOS-HCC
+42,18,3,Steatotic HCC
+42,19,3,Steatotic HCC
+42,20,3,Steatotic HCC
+42,21,3,Steatotic HCC
+42,22,3,Steatotic HCC
+42,23,3,Steatotic HCC
+42,24,3,Steatotic HCC
+42,25,3,Steatotic HCC
+42,26,3,Steatotic HCC
+42,27,3,Steatotic HCC
+42,28,3,Steatotic HCC
+42,29,3,Steatotic HCC
+42,30,3,Steatotic HCC
+42,31,3,Steatotic HCC
+42,32,3,Steatotic HCC
+42,33,3,Steatotic HCC
+42,34,3,Steatotic HCC
+42,35,3,Steatotic HCC
+42,36,3,Steatotic HCC
+42,37,3,Steatotic HCC
+42,38,0,NOS-HCC
+42,39,0,NOS-HCC
+42,40,0,NOS-HCC
+42,41,0,NOS-HCC
+42,42,0,NOS-HCC
+42,43,0,NOS-HCC
+42,44,0,NOS-HCC
+42,45,0,NOS-HCC
+42,46,0,NOS-HCC
+42,47,0,NOS-HCC
+42,48,0,NOS-HCC
+42,49,2,SH-HCC
+43,0,2,SH-HCC
+43,1,2,SH-HCC
+43,2,2,SH-HCC
+43,3,2,SH-HCC
+43,4,2,SH-HCC
+43,5,1,Intratumoral fibrous septa
+43,6,0,NOS-HCC
+43,7,0,NOS-HCC
+43,8,0,NOS-HCC
+43,9,0,NOS-HCC
+43,10,0,NOS-HCC
+43,11,0,NOS-HCC
+43,12,0,NOS-HCC
+43,13,0,NOS-HCC
+43,14,3,Steatotic HCC
+43,15,3,Steatotic HCC
+43,16,3,Steatotic HCC
+43,17,0,NOS-HCC
+43,18,3,Steatotic HCC
+43,19,3,Steatotic HCC
+43,20,3,Steatotic HCC
+43,21,3,Steatotic HCC
+43,22,3,Steatotic HCC
+43,23,3,Steatotic HCC
+43,24,3,Steatotic HCC
+43,25,3,Steatotic HCC
+43,26,3,Steatotic HCC
+43,27,3,Steatotic HCC
+43,28,3,Steatotic HCC
+43,29,3,Steatotic HCC
+43,30,0,NOS-HCC
+43,31,0,NOS-HCC
+43,32,3,Steatotic HCC
+43,33,3,Steatotic HCC
+43,34,3,Steatotic HCC
+43,35,3,Steatotic HCC
+43,36,3,Steatotic HCC
+43,37,3,Steatotic HCC
+43,38,3,Steatotic HCC
+43,39,0,NOS-HCC
+43,40,0,NOS-HCC
+43,41,0,NOS-HCC
+43,42,0,NOS-HCC
+43,43,0,NOS-HCC
+43,44,0,NOS-HCC
+43,45,0,NOS-HCC
+43,46,3,Steatotic HCC
+43,47,0,NOS-HCC
+43,48,0,NOS-HCC
+43,49,2,SH-HCC
+44,0,2,SH-HCC
+44,1,2,SH-HCC
+44,2,2,SH-HCC
+44,3,1,Intratumoral fibrous septa
+44,4,1,Intratumoral fibrous septa
+44,5,0,NOS-HCC
+44,6,0,NOS-HCC
+44,7,0,NOS-HCC
+44,8,0,NOS-HCC
+44,9,0,NOS-HCC
+44,10,0,NOS-HCC
+44,11,0,NOS-HCC
+44,12,0,NOS-HCC
+44,13,0,NOS-HCC
+44,14,3,Steatotic HCC
+44,15,3,Steatotic HCC
+44,16,3,Steatotic HCC
+44,17,3,Steatotic HCC
+44,18,3,Steatotic HCC
+44,19,3,Steatotic HCC
+44,20,3,Steatotic HCC
+44,21,3,Steatotic HCC
+44,22,3,Steatotic HCC
+44,23,3,Steatotic HCC
+44,24,3,Steatotic HCC
+44,25,3,Steatotic HCC
+44,26,3,Steatotic HCC
+44,27,3,Steatotic HCC
+44,28,3,Steatotic HCC
+44,29,3,Steatotic HCC
+44,30,3,Steatotic HCC
+44,31,3,Steatotic HCC
+44,32,3,Steatotic HCC
+44,33,3,Steatotic HCC
+44,34,3,Steatotic HCC
+44,35,3,Steatotic HCC
+44,36,3,Steatotic HCC
+44,37,3,Steatotic HCC
+44,38,3,Steatotic HCC
+44,39,0,NOS-HCC
+44,40,0,NOS-HCC
+44,41,0,NOS-HCC
+44,42,0,NOS-HCC
+44,43,0,NOS-HCC
+44,44,0,NOS-HCC
+44,45,0,NOS-HCC
+44,46,0,NOS-HCC
+44,47,0,NOS-HCC
+44,48,0,NOS-HCC
+44,49,2,SH-HCC
+45,0,1,Intratumoral fibrous septa
+45,1,1,Intratumoral fibrous septa
+45,2,1,Intratumoral fibrous septa
+45,3,0,NOS-HCC
+45,4,0,NOS-HCC
+45,5,0,NOS-HCC
+45,6,0,NOS-HCC
+45,7,0,NOS-HCC
+45,8,0,NOS-HCC
+45,9,0,NOS-HCC
+45,10,0,NOS-HCC
+45,11,0,NOS-HCC
+45,12,0,NOS-HCC
+45,13,0,NOS-HCC
+45,14,0,NOS-HCC
+45,15,3,Steatotic HCC
+45,16,3,Steatotic HCC
+45,17,3,Steatotic HCC
+45,18,3,Steatotic HCC
+45,19,3,Steatotic HCC
+45,20,3,Steatotic HCC
+45,21,3,Steatotic HCC
+45,22,3,Steatotic HCC
+45,23,3,Steatotic HCC
+45,24,3,Steatotic HCC
+45,25,3,Steatotic HCC
+45,26,3,Steatotic HCC
+45,27,3,Steatotic HCC
+45,28,3,Steatotic HCC
+45,29,3,Steatotic HCC
+45,30,3,Steatotic HCC
+45,31,3,Steatotic HCC
+45,32,3,Steatotic HCC
+45,33,3,Steatotic HCC
+45,34,3,Steatotic HCC
+45,35,3,Steatotic HCC
+45,36,3,Steatotic HCC
+45,37,3,Steatotic HCC
+45,38,3,Steatotic HCC
+45,39,3,Steatotic HCC
+45,40,0,NOS-HCC
+45,41,0,NOS-HCC
+45,42,0,NOS-HCC
+45,43,0,NOS-HCC
+45,44,0,NOS-HCC
+45,45,0,NOS-HCC
+45,46,0,NOS-HCC
+45,47,0,NOS-HCC
+45,48,4,unlabelled (grey)
+45,49,0,NOS-HCC
+46,0,2,SH-HCC
+46,1,1,Intratumoral fibrous septa
+46,2,1,Intratumoral fibrous septa
+46,3,0,NOS-HCC
+46,4,0,NOS-HCC
+46,5,0,NOS-HCC
+46,6,0,NOS-HCC
+46,7,0,NOS-HCC
+46,8,0,NOS-HCC
+46,9,0,NOS-HCC
+46,10,0,NOS-HCC
+46,11,0,NOS-HCC
+46,12,0,NOS-HCC
+46,13,0,NOS-HCC
+46,14,3,Steatotic HCC
+46,15,3,Steatotic HCC
+46,16,1,Intratumoral fibrous septa
+46,17,0,NOS-HCC
+46,18,3,Steatotic HCC
+46,19,3,Steatotic HCC
+46,20,3,Steatotic HCC
+46,21,3,Steatotic HCC
+46,22,3,Steatotic HCC
+46,23,0,NOS-HCC
+46,24,3,Steatotic HCC
+46,25,3,Steatotic HCC
+46,26,3,Steatotic HCC
+46,27,3,Steatotic HCC
+46,28,3,Steatotic HCC
+46,29,3,Steatotic HCC
+46,30,3,Steatotic HCC
+46,31,3,Steatotic HCC
+46,32,3,Steatotic HCC
+46,33,3,Steatotic HCC
+46,34,3,Steatotic HCC
+46,35,3,Steatotic HCC
+46,36,3,Steatotic HCC
+46,37,3,Steatotic HCC
+46,38,3,Steatotic HCC
+46,39,3,Steatotic HCC
+46,40,0,NOS-HCC
+46,41,0,NOS-HCC
+46,42,0,NOS-HCC
+46,43,0,NOS-HCC
+46,44,0,NOS-HCC
+46,45,0,NOS-HCC
+46,46,0,NOS-HCC
+46,47,0,NOS-HCC
+46,48,0,NOS-HCC
+46,49,0,NOS-HCC
+47,0,2,SH-HCC
+47,1,2,SH-HCC
+47,2,2,SH-HCC
+47,3,0,NOS-HCC
+47,4,0,NOS-HCC
+47,5,0,NOS-HCC
+47,6,0,NOS-HCC
+47,7,0,NOS-HCC
+47,8,0,NOS-HCC
+47,9,0,NOS-HCC
+47,10,0,NOS-HCC
+47,11,0,NOS-HCC
+47,12,0,NOS-HCC
+47,13,0,NOS-HCC
+47,14,3,Steatotic HCC
+47,15,3,Steatotic HCC
+47,16,3,Steatotic HCC
+47,17,1,Intratumoral fibrous septa
+47,18,3,Steatotic HCC
+47,19,3,Steatotic HCC
+47,20,3,Steatotic HCC
+47,21,3,Steatotic HCC
+47,22,0,NOS-HCC
+47,23,3,Steatotic HCC
+47,24,4,unlabelled (grey)
+47,25,3,Steatotic HCC
+47,26,3,Steatotic HCC
+47,27,3,Steatotic HCC
+47,28,3,Steatotic HCC
+47,29,3,Steatotic HCC
+47,30,3,Steatotic HCC
+47,31,3,Steatotic HCC
+47,32,3,Steatotic HCC
+47,33,3,Steatotic HCC
+47,34,4,unlabelled (grey)
+47,35,3,Steatotic HCC
+47,36,3,Steatotic HCC
+47,37,3,Steatotic HCC
+47,38,3,Steatotic HCC
+47,39,3,Steatotic HCC
+47,40,0,NOS-HCC
+47,41,0,NOS-HCC
+47,42,0,NOS-HCC
+47,43,0,NOS-HCC
+47,44,0,NOS-HCC
+47,45,0,NOS-HCC
+47,46,0,NOS-HCC
+47,47,0,NOS-HCC
+47,48,0,NOS-HCC
+47,49,0,NOS-HCC
+48,0,2,SH-HCC
+48,1,2,SH-HCC
+48,2,2,SH-HCC
+48,3,2,SH-HCC
+48,4,0,NOS-HCC
+48,5,0,NOS-HCC
+48,6,0,NOS-HCC
+48,7,0,NOS-HCC
+48,8,0,NOS-HCC
+48,9,0,NOS-HCC
+48,10,0,NOS-HCC
+48,11,0,NOS-HCC
+48,12,0,NOS-HCC
+48,13,0,NOS-HCC
+48,14,3,Steatotic HCC
+48,15,3,Steatotic HCC
+48,16,3,Steatotic HCC
+48,17,3,Steatotic HCC
+48,18,3,Steatotic HCC
+48,19,3,Steatotic HCC
+48,20,3,Steatotic HCC
+48,21,3,Steatotic HCC
+48,22,3,Steatotic HCC
+48,23,3,Steatotic HCC
+48,24,3,Steatotic HCC
+48,25,3,Steatotic HCC
+48,26,3,Steatotic HCC
+48,27,3,Steatotic HCC
+48,28,3,Steatotic HCC
+48,29,3,Steatotic HCC
+48,30,3,Steatotic HCC
+48,31,3,Steatotic HCC
+48,32,3,Steatotic HCC
+48,33,3,Steatotic HCC
+48,34,3,Steatotic HCC
+48,35,3,Steatotic HCC
+48,36,3,Steatotic HCC
+48,37,3,Steatotic HCC
+48,38,3,Steatotic HCC
+48,39,3,Steatotic HCC
+48,40,3,Steatotic HCC
+48,41,0,NOS-HCC
+48,42,0,NOS-HCC
+48,43,0,NOS-HCC
+48,44,0,NOS-HCC
+48,45,0,NOS-HCC
+48,46,0,NOS-HCC
+48,47,0,NOS-HCC
+48,48,0,NOS-HCC
+48,49,0,NOS-HCC
+49,0,2,SH-HCC
+49,1,2,SH-HCC
+49,2,2,SH-HCC
+49,3,2,SH-HCC
+49,4,2,SH-HCC
+49,5,0,NOS-HCC
+49,6,0,NOS-HCC
+49,7,0,NOS-HCC
+49,8,0,NOS-HCC
+49,9,0,NOS-HCC
+49,10,0,NOS-HCC
+49,11,0,NOS-HCC
+49,12,0,NOS-HCC
+49,13,3,Steatotic HCC
+49,14,3,Steatotic HCC
+49,15,3,Steatotic HCC
+49,16,3,Steatotic HCC
+49,17,3,Steatotic HCC
+49,18,3,Steatotic HCC
+49,19,3,Steatotic HCC
+49,20,3,Steatotic HCC
+49,21,3,Steatotic HCC
+49,22,3,Steatotic HCC
+49,23,3,Steatotic HCC
+49,24,3,Steatotic HCC
+49,25,3,Steatotic HCC
+49,26,3,Steatotic HCC
+49,27,3,Steatotic HCC
+49,28,3,Steatotic HCC
+49,29,3,Steatotic HCC
+49,30,3,Steatotic HCC
+49,31,3,Steatotic HCC
+49,32,3,Steatotic HCC
+49,33,3,Steatotic HCC
+49,34,3,Steatotic HCC
+49,35,3,Steatotic HCC
+49,36,3,Steatotic HCC
+49,37,3,Steatotic HCC
+49,38,3,Steatotic HCC
+49,39,3,Steatotic HCC
+49,40,3,Steatotic HCC
+49,41,3,Steatotic HCC
+49,42,3,Steatotic HCC
+49,43,0,NOS-HCC
+49,44,1,Intratumoral fibrous septa
+49,45,0,NOS-HCC
+49,46,0,NOS-HCC
+49,47,0,NOS-HCC
+49,48,0,NOS-HCC
+49,49,0,NOS-HCC
